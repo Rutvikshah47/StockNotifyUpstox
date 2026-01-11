@@ -1,0 +1,2296 @@
+[I 260111 14:24:40 live_chart:210] Starting OAuth authentication...
+[I 260111 14:25:41 live_chart:210] Starting OAuth authentication...
+[I 260111 14:25:53 live_chart:93] Access token saved
+[I 260111 14:25:53 live_chart:261] Authentication successful!
+[I 260111 14:25:53 live_chart:1259] Symbol: Nifty 50
+[E 260111 14:25:53 live_chart:343] Get funds error: (400)
+    Reason: Bad Request
+    HTTP response headers: HTTPHeaderDict({'Date': 'Sun, 11 Jan 2026 08:55:53 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'CF-RAY': '9bc3329e4e433c12-BLR', 'reqid': 'b0162d7c-d638-45b7-ae00-fd522b83468e', 'vary': 'Origin, Access-Control-Request-Method, Access-Control-Request-Headers', 'message': 'request failed', 'requestid': 'b04229b5-fd21-4e94-8c5d-f501bfd599ce', 'x-content-type-options': 'nosniff', 'x-xss-protection': '0', 'Cache-Control': 'no-cache, no-store, max-age=0, must-revalidate', 'pragma': 'no-cache', 'expires': '0', 'strict-transport-security': 'max-age=0; includeSubDomains', 'x-frame-options': 'DENY', 'cf-cache-status': 'DYNAMIC', 'Set-Cookie': '__cf_bm=gzJeLGng0Kw_9j2YNJXOKkXC3qAxjuE0AzQhV2nxfic-1768121753-1.0.1.1-3dPV6I2WBquvg5B7rCYihJoa8pW9hRG3Zc2VRmZzEc_mgek5DIAXRBGicis1JzT3; path=/; expires=Sun, 11-Jan-26 09:25:53 GMT; domain=.upstox.com; HttpOnly; Secure; SameSite=None, _cfuvid=cxGnYbMe8yi8fno.QfHzuhdUaR4KInl5Yx2HQzWKcRE-1768121753422-0.0.1.1-604800000; path=/; domain=.upstox.com; HttpOnly; Secure; SameSite=None', 'Server': 'cloudflare', 'alt-svc': 'h3=":443"; ma=86400'})
+    HTTP response body: b'{"status":"error","errors":[{"errorCode":"UDAPI100036","message":"Invalid input","propertyPath":"segment","invalidValue":"None","error_code":"UDAPI100036","property_path":"segment","invalid_value":"None"}]}'
+    
+[I 260111 14:25:53 live_chart:1271] Loading historical data...
+[E 260111 14:25:53 live_chart:375] Historical data error: (400)
+    Reason: Bad Request
+    HTTP response headers: HTTPHeaderDict({'Date': 'Sun, 11 Jan 2026 08:55:53 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'CF-RAY': '9bc3329f4d4d3c01-BLR', 'reqid': '34d3ddaf-1014-4904-b1e1-b5ca0ead6e21', 'vary': 'Origin, Access-Control-Request-Method, Access-Control-Request-Headers', 'message': 'request failed', 'requestid': '3d51ff02-4e2d-44a8-b331-e8d6cef1f094', 'x-content-type-options': 'nosniff', 'x-xss-protection': '0', 'Cache-Control': 'no-cache, no-store, max-age=0, must-revalidate', 'pragma': 'no-cache', 'expires': '0', 'strict-transport-security': 'max-age=0; includeSubDomains', 'x-frame-options': 'DENY', 'cf-cache-status': 'MISS', 'Set-Cookie': '__cf_bm=llv.UpW_6nRAWSB0QABZScSbtj5Z3yHLAAJc6xv2Pcg-1768121753-1.0.1.1-cYDN8T7UvPtLrE8q.YetPrAbPtTEoqhLyFQd3bRF8lv_DRQqAxLkAVhmOdcvvFlk; path=/; expires=Sun, 11-Jan-26 09:25:53 GMT; domain=.upstox.com; HttpOnly; Secure; SameSite=None, _cfuvid=Lgko5LbWF722chRkeVySyrj13f8ToNyT4feT1507z7o-1768121753526-0.0.1.1-604800000; path=/; domain=.upstox.com; HttpOnly; Secure; SameSite=None', 'Server': 'cloudflare', 'alt-svc': 'h3=":443"; ma=86400'})
+    HTTP response body: b'{"status":"error","errors":[{"errorCode":"UDAPI1148","message":"Invalid date range","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1148","property_path":null,"invalid_value":null}]}'
+    
+[I 260111 14:25:53 live_chart:646] Saved 248 candles for NSE_INDEX|Nifty 50 (day)
+[I 260111 14:25:53 live_chart:646] Saved 121 candles for NSE_INDEX|Nifty 50 (month)
+[I 260111 14:25:53 live_chart:646] Saved 522 candles for NSE_INDEX|Nifty 50 (week)
+[I 260111 14:25:53 live_chart:1291]   1minute: 0 candles
+[I 260111 14:25:53 live_chart:1291]   30minute: 0 candles
+[I 260111 14:25:53 live_chart:1291]   day: 248 candles
+[I 260111 14:25:53 live_chart:1291]   week: 522 candles
+[I 260111 14:25:53 live_chart:1291]   month: 121 candles
+[I 260111 14:25:53 live_chart:985] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:25:53 live_chart:1185] Chart server: http://localhost:8080
+[I 260111 14:25:53 live_chart:1326] Market CLOSED
+[I 260111 14:26:23 live_chart:985] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:26:54 live_chart:985] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:27:24 live_chart:985] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:27:54 live_chart:985] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:28:24 live_chart:985] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:28:55 live_chart:985] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:29:25 live_chart:985] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:29:55 live_chart:985] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:30:25 live_chart:985] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:30:55 live_chart:985] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:31:08 live_chart:1358] Shutting down...
+[I 260111 14:36:26 live_chart:104] Telegram notifications enabled for 1 recipient(s)
+[I 260111 14:36:28 live_chart:114] ✅ Telegram test message sent!
+[I 260111 14:36:28 live_chart:242] Using cached access token
+[I 260111 14:36:28 live_chart:531] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 14:36:28 live_chart:1376] Loading historical data...
+[I 260111 14:36:28 live_chart:364] Saved 522 candles for NSE_INDEX|Nifty 50 (week)
+[I 260111 14:36:28 live_chart:364] Saved 248 candles for NSE_INDEX|Nifty 50 (day)
+[I 260111 14:36:28 live_chart:364] Saved 121 candles for NSE_INDEX|Nifty 50 (month)
+[E 260111 14:36:28 live_chart:601] Historical data error: (400)
+    Reason: Bad Request
+    HTTP response headers: HTTPHeaderDict({'Date': 'Sun, 11 Jan 2026 09:06:28 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'CF-RAY': '9bc3421f9fd83c07-BLR', 'reqid': '325c5d16-449d-4cd9-b95b-7187ee392ca9', 'vary': 'Origin, Access-Control-Request-Method, Access-Control-Request-Headers', 'message': 'request failed', 'requestid': '6aeb75b5-9951-4281-8e15-9ff38c117e86', 'x-content-type-options': 'nosniff', 'x-xss-protection': '0', 'Cache-Control': 'no-cache, no-store, max-age=0, must-revalidate', 'pragma': 'no-cache', 'expires': '0', 'strict-transport-security': 'max-age=0; includeSubDomains', 'x-frame-options': 'DENY', 'cf-cache-status': 'MISS', 'Set-Cookie': '__cf_bm=t4ClQLrnbqIhgDJSd7XjGaiPqKt5s0OR3LyWqM.1NuM-1768122388-1.0.1.1-kp6WY21NCUiwpHcKD_cOUEpLhWLekfAjXlnYFMaNb3s0iLC7z2JKr0uvMRSzOyKE; path=/; expires=Sun, 11-Jan-26 09:36:28 GMT; domain=.upstox.com; HttpOnly; Secure; SameSite=None, _cfuvid=Wvs.GOZhP5OUM11_OoVpjXXEdIrjc2VLSnBQYEd3l6U-1768122388518-0.0.1.1-604800000; path=/; domain=.upstox.com; HttpOnly; Secure; SameSite=None', 'Server': 'cloudflare', 'alt-svc': 'h3=":443"; ma=86400'})
+    HTTP response body: b'{"status":"error","errors":[{"errorCode":"UDAPI1148","message":"Invalid date range","propertyPath":null,"invalidValue":null,"error_code":"UDAPI1148","property_path":null,"invalid_value":null}]}'
+    
+[I 260111 14:36:28 live_chart:1383]   1m: 0 candles
+[I 260111 14:36:28 live_chart:1383]   30m: 0 candles
+[I 260111 14:36:28 live_chart:1383]   1D: 248 candles
+[I 260111 14:36:28 live_chart:1383]   1W: 522 candles
+[I 260111 14:36:28 live_chart:1383]   1M: 121 candles
+[I 260111 14:36:28 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:36:28 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:36:28 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:36:28 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:36:28 live_chart:188] Marked 74 existing signals
+[I 260111 14:36:28 live_chart:178] 📢 Live notifications enabled
+[I 260111 14:36:28 live_chart:1399] Market closed - live feed not started
+[I 260111 14:36:28 live_chart:1500] System running. Press Ctrl+C to stop.
+[I 260111 14:36:28 live_chart:1426] 
+[I 260111 14:36:28 live_chart:1427] ========================================
+[I 260111 14:36:28 live_chart:1428]   CHART: http://localhost:8080/chart.html
+[I 260111 14:36:28 live_chart:1429] ========================================
+[I 260111 14:36:28 live_chart:1430] 
+[I 260111 14:36:58 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:36:58 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:36:58 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:36:58 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:37:28 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:37:28 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:37:28 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:37:28 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:37:58 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:37:58 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:37:58 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:37:58 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:38:28 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:38:28 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:38:28 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:38:28 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:38:58 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:38:59 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:38:59 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:38:59 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:39:29 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:39:29 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:39:29 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:39:29 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:39:59 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:39:59 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:39:59 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:39:59 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:40:29 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:40:29 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:40:29 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:40:29 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:40:59 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:40:59 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:40:59 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:40:59 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:41:29 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:41:29 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:41:29 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:41:29 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:41:59 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:41:59 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:41:59 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:41:59 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:42:29 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:42:29 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:42:29 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:42:29 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:42:59 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:42:59 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:42:59 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:42:59 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:43:29 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:43:29 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:43:30 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:43:30 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:44:00 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:44:00 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:44:00 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:44:00 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:44:30 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:44:30 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:44:30 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:44:30 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:45:00 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:45:00 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:45:00 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:45:00 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:45:30 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:45:30 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:45:30 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:45:30 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:46:00 live_chart:894] Loaded 248 candles for 1D (22 signals)
+[I 260111 14:46:00 live_chart:894] Loaded 500 candles for 1W (44 signals)
+[I 260111 14:46:00 live_chart:894] Loaded 121 candles for 1M (8 signals)
+[I 260111 14:46:00 live_chart:907] Chart saved: /Users/rutvik.shah/Documents/IIFL/upstox-trading/chart.html
+[I 260111 14:46:06 live_chart:1520] Shutting down...
+[I 260111 14:53:04 app:201] Database initialized
+[I 260111 14:53:04 app:109] Using cached access token
+[I 260111 14:53:04 app:392] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 14:53:04 app:1735] Starting server on port 8080...
+[I 260111 14:55:51 app:201] Database initialized
+[I 260111 14:55:51 app:109] Using cached access token
+[I 260111 14:55:52 app:392] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 14:55:52 app:1735] Starting server on port 8080...
+[I 260111 15:02:37 app:201] Database initialized
+[I 260111 15:02:37 app:109] Using cached access token
+[I 260111 15:02:37 app:392] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 15:02:37 app:1937] Starting server on port 8080...
+[I 260111 15:09:19 app:201] Database initialized
+[I 260111 15:09:19 app:1649] Downloading NSE instruments from https://assets.upstox.com/market-quote/instruments/exchange/NSE.json
+[I 260111 15:09:19 app:109] Using cached access token
+[E 260111 15:09:19 app:1657] Failed to download NSE instruments: HTTP Error 403: Forbidden
+[I 260111 15:09:19 app:1649] Downloading BSE instruments from https://assets.upstox.com/market-quote/instruments/exchange/BSE.json
+[I 260111 15:09:19 app:392] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 15:09:19 app:2144] Starting server on port 8080...
+[E 260111 15:09:19 app:1657] Failed to download BSE instruments: HTTP Error 403: Forbidden
+[I 260111 15:09:19 app:1649] Downloading MCX instruments from https://assets.upstox.com/market-quote/instruments/exchange/MCX.json
+[E 260111 15:09:19 app:1657] Failed to download MCX instruments: HTTP Error 403: Forbidden
+[I 260111 15:10:43 app:201] Database initialized
+[I 260111 15:10:43 app:1662] Downloading NSE instruments from https://assets.upstox.com/market-quote/instruments/exchange/NSE.json
+[I 260111 15:10:43 app:109] Using cached access token
+[E 260111 15:10:43 app:1670] Failed to download NSE instruments: 403 Client Error: Forbidden for url: https://assets.upstox.com/market-quote/instruments/exchange/NSE.json
+[I 260111 15:10:43 app:1662] Downloading BSE instruments from https://assets.upstox.com/market-quote/instruments/exchange/BSE.json
+[I 260111 15:10:43 app:392] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 15:10:43 app:2157] Starting server on port 8080...
+[E 260111 15:10:44 app:1670] Failed to download BSE instruments: 403 Client Error: Forbidden for url: https://assets.upstox.com/market-quote/instruments/exchange/BSE.json
+[I 260111 15:10:44 app:1662] Downloading MCX instruments from https://assets.upstox.com/market-quote/instruments/exchange/MCX.json
+[E 260111 15:10:44 app:1670] Failed to download MCX instruments: 403 Client Error: Forbidden for url: https://assets.upstox.com/market-quote/instruments/exchange/MCX.json
+[I 260111 15:21:58 app:201] Database initialized
+[I 260111 15:21:58 app:1668] Downloading COMPLETE instruments from https://assets.upstox.com/market-quote/instruments/exchange/complete.json
+[I 260111 15:21:58 app:109] Using cached access token
+[E 260111 15:21:59 app:1676] Failed to download COMPLETE instruments: 403 Client Error: Forbidden for url: https://assets.upstox.com/market-quote/instruments/exchange/complete.json
+[I 260111 15:21:59 app:1668] Downloading NSE instruments from https://assets.upstox.com/market-quote/instruments/exchange/NSE.json.gz
+[I 260111 15:21:59 app:392] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 15:21:59 app:2261] Starting server on port 8080...
+[E 260111 15:22:01 app:1676] Failed to download NSE instruments: Expecting value: line 1 column 1 (char 0)
+[I 260111 15:26:26 app:201] Database initialized
+[I 260111 15:26:26 app:1668] Downloading COMPLETE instruments from https://assets.upstox.com/market-quote/instruments/exchange/complete.json
+[I 260111 15:26:26 app:109] Using cached access token
+[E 260111 15:26:26 app:1676] Failed to download COMPLETE instruments: 403 Client Error: Forbidden for url: https://assets.upstox.com/market-quote/instruments/exchange/complete.json
+[I 260111 15:26:26 app:1668] Downloading NSE instruments from https://assets.upstox.com/market-quote/instruments/exchange/NSE.json.gz
+[I 260111 15:26:26 app:392] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 15:26:26 app:2261] Starting server on port 8080...
+[E 260111 15:26:26 app:1676] Failed to download NSE instruments: Expecting value: line 1 column 1 (char 0)
+[I 260111 15:27:00 app:1344] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 15:27:00 app:1349] Using 500 cached candles
+[I 260111 15:28:58 app:1344] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 15:28:58 app:1349] Using 500 cached candles
+[I 260111 15:29:08 app:1344] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 15:29:08 app:1349] Using 500 cached candles
+[I 260111 15:29:10 app:1344] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 15:29:10 app:1349] Using 500 cached candles
+[I 260111 15:29:18 app:1789] Using fallback search for: ns
+[I 260111 15:29:19 app:1789] Using fallback search for: nse
+[I 260111 15:29:20 app:1789] Using fallback search for: ns
+[I 260111 15:29:22 app:1789] Using fallback search for: ni
+[I 260111 15:29:22 app:1789] Using fallback search for: nif
+[I 260111 15:29:23 app:1789] Using fallback search for: nift
+[I 260111 15:29:23 app:1789] Using fallback search for: nifty
+[I 260111 15:32:54 app:1789] Using fallback search for: sv
+[I 260111 15:32:56 app:1789] Using fallback search for: sb
+[I 260111 15:32:56 app:1789] Using fallback search for: sbi
+[I 260111 15:32:56 app:1789] Using fallback search for: sbin
+[I 260111 15:32:57 app:1344] Fetching candles for NSE_EQ|INE062A01020, interval=day
+[I 260111 15:32:57 app:1349] Using 500 cached candles
+[I 260111 15:33:00 app:1370] Fetching intraday data for NSE_EQ|INE062A01020, interval=1minute
+[W 260111 15:33:00 app:1379] No intraday candles for NSE_EQ|INE062A01020
+[I 260111 15:33:01 app:1344] Fetching candles for NSE_EQ|INE062A01020, interval=5minute
+[E 260111 15:33:01 app:758] Historical data error: (400)
+    Reason: Bad Request
+    HTTP response headers: HTTPHeaderDict({'Date': 'Sun, 11 Jan 2026 10:03:01 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'CF-RAY': '9bc394f6dacc3c06-BLR', 'reqId': 'bf01323b-6fb4-4731-ba8f-e589b254cf65', 'Vary': 'Origin, Access-Control-Request-Method, Access-Control-Request-Headers', 'message': 'request failed', 'requestId': '4f4c800b-3de4-4fc2-8fce-484f0fca381a', 'X-Content-Type-Options': 'nosniff', 'X-XSS-Protection': '0', 'Cache-Control': 'no-cache, no-store, max-age=0, must-revalidate', 'Pragma': 'no-cache', 'Expires': '0', 'Strict-Transport-Security': 'max-age=0; includeSubDomains', 'X-Frame-Options': 'DENY', 'cf-cache-status': 'MISS', 'Set-Cookie': '__cf_bm=CrzrDLPHuHOkE5DMb_S6EBEHYLdzcK7UgnrXiC0xVOE-1768125781-1.0.1.1-YpB8ji6nkv428JZdEtzH4bUTt1QTvgHxdeaCQGveD8tB6mIR0zsVyFDnXBJSQ5RX; path=/; expires=Sun, 11-Jan-26 10:33:01 GMT; domain=.upstox.com; HttpOnly; Secure; SameSite=None, _cfuvid=her2klbXc844ZPXfEmfenvNnstyOCg0HPqixy5M8gGo-1768125781645-0.0.1.1-604800000; path=/; domain=.upstox.com; HttpOnly; Secure; SameSite=None', 'Server': 'cloudflare', 'alt-svc': 'h3=":443"; ma=86400'})
+    HTTP response body: b'{"status":"error","errors":[{"errorCode":"UDAPI1020","message":"Interval accepts one of (1minute,30minute,day,week,month)","propertyPath":"getHistoricalCandleData.interval","invalidValue":"5minute","error_code":"UDAPI1020","property_path":"getHistoricalCandleData.interval","invalid_value":"5minute"}]}'
+    
+[W 260111 15:33:01 app:1360] No candles returned for NSE_EQ|INE062A01020
+[I 260111 15:33:02 app:1344] Fetching candles for NSE_EQ|INE062A01020, interval=15minute
+[E 260111 15:33:03 app:758] Historical data error: (400)
+    Reason: Bad Request
+    HTTP response headers: HTTPHeaderDict({'Date': 'Sun, 11 Jan 2026 10:03:03 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'CF-RAY': '9bc394ff5a7e3c06-BLR', 'reqId': 'de6a5d11-c25e-44bc-a407-904c2f49d579', 'Vary': 'Origin, Access-Control-Request-Method, Access-Control-Request-Headers', 'message': 'request failed', 'requestId': 'fe24612a-ea2c-4b9f-97cf-fb7119e74e10', 'X-Content-Type-Options': 'nosniff', 'X-XSS-Protection': '0', 'Cache-Control': 'no-cache, no-store, max-age=0, must-revalidate', 'Pragma': 'no-cache', 'Expires': '0', 'Strict-Transport-Security': 'max-age=0; includeSubDomains', 'X-Frame-Options': 'DENY', 'cf-cache-status': 'MISS', 'Set-Cookie': '__cf_bm=gPEeu6wTa3krtOLoT7NdAVQFOXM7iavoObUshyTBPVQ-1768125783-1.0.1.1-Dyv2oYYLcCYBxYhNycFudTOJQHYXPXHxYqx9gubLSOP9QC5rQbMcta52FVA8bg9q; path=/; expires=Sun, 11-Jan-26 10:33:03 GMT; domain=.upstox.com; HttpOnly; Secure; SameSite=None, _cfuvid=ubM7gVi1x68nkJMZ3YW1iMJM.zaRW0ASJQD7vKdmIRQ-1768125783024-0.0.1.1-604800000; path=/; domain=.upstox.com; HttpOnly; Secure; SameSite=None', 'Server': 'cloudflare', 'alt-svc': 'h3=":443"; ma=86400'})
+    HTTP response body: b'{"status":"error","errors":[{"errorCode":"UDAPI1020","message":"Interval accepts one of (1minute,30minute,day,week,month)","propertyPath":"getHistoricalCandleData.interval","invalidValue":"15minute","error_code":"UDAPI1020","property_path":"getHistoricalCandleData.interval","invalid_value":"15minute"}]}'
+    
+[W 260111 15:33:03 app:1360] No candles returned for NSE_EQ|INE062A01020
+[I 260111 15:33:03 app:1344] Fetching candles for NSE_EQ|INE062A01020, interval=30minute
+[I 260111 15:33:03 app:1356] Fetched 808 candles from API
+[I 260111 15:33:23 app:1344] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 15:33:23 app:1349] Using 500 cached candles
+[I 260111 15:33:37 app:1344] Fetching candles for NSE_INDEX|Nifty 50, interval=week
+[I 260111 15:33:37 app:1356] Fetched 523 candles from API
+[I 260111 15:33:40 app:1344] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 15:33:40 app:1349] Using 500 cached candles
+[I 260111 15:33:41 app:1344] Fetching candles for NSE_INDEX|Nifty 50, interval=1hour
+[E 260111 15:33:41 app:758] Historical data error: (400)
+    Reason: Bad Request
+    HTTP response headers: HTTPHeaderDict({'Date': 'Sun, 11 Jan 2026 10:03:41 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'CF-RAY': '9bc395eddb443c06-BLR', 'reqId': '090a9db4-c634-44e0-aee5-d61de4e24818', 'Vary': 'Origin, Access-Control-Request-Method, Access-Control-Request-Headers', 'message': 'request failed', 'requestId': '19481cf7-2e5b-4291-9167-f2e68ab3717f', 'X-Content-Type-Options': 'nosniff', 'X-XSS-Protection': '0', 'Cache-Control': 'no-cache, no-store, max-age=0, must-revalidate', 'Pragma': 'no-cache', 'Expires': '0', 'Strict-Transport-Security': 'max-age=0; includeSubDomains', 'X-Frame-Options': 'DENY', 'cf-cache-status': 'MISS', 'Set-Cookie': '__cf_bm=E2t.wJ575fthp4BOP_Ou1q0brse9WjHPq5HmLAAYmeQ-1768125821-1.0.1.1-zYWVnEQFiEzqlh9EMRs..eyNOJ87RwPfgy0YqQHAUhKBOdNIH1wEFz7VAtPjlYk2; path=/; expires=Sun, 11-Jan-26 10:33:41 GMT; domain=.upstox.com; HttpOnly; Secure; SameSite=None, _cfuvid=K6_PozKv9.MQiXxtuT3Bvxg4McJ80DQS.UBO6YS_tKo-1768125821150-0.0.1.1-604800000; path=/; domain=.upstox.com; HttpOnly; Secure; SameSite=None', 'Server': 'cloudflare', 'alt-svc': 'h3=":443"; ma=86400'})
+    HTTP response body: b'{"status":"error","errors":[{"errorCode":"UDAPI1020","message":"Interval accepts one of (1minute,30minute,day,week,month)","propertyPath":"getHistoricalCandleData.interval","invalidValue":"1hour","error_code":"UDAPI1020","property_path":"getHistoricalCandleData.interval","invalid_value":"1hour"}]}'
+    
+[W 260111 15:33:41 app:1360] No candles returned for NSE_INDEX|Nifty 50
+[I 260111 15:33:45 app:1344] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 15:33:45 app:1356] Fetched 808 candles from API
+[I 260111 15:52:22 app:201] Database initialized
+[I 260111 15:52:23 app:1702] Loaded 152689 instruments from shares.json
+[I 260111 15:52:23 app:109] Using cached access token
+[I 260111 15:52:23 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 15:52:23 app:1947] Starting server on port 8080...
+[I 260111 15:52:23 app:201] Database initialized
+[I 260111 15:52:24 app:1702] Loaded 152689 instruments from shares.json
+[I 260111 15:52:24 app:109] Using cached access token
+[I 260111 15:52:24 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 15:52:24 app:1947] Starting server on port 8080...
+[I 260111 15:52:26 app:1406] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 15:52:26 app:1411] Using 500 cached candles
+[I 260111 15:52:46 app:1809] Search 'ni' returned 50 results
+[I 260111 15:52:46 app:1809] Search 'nif' returned 50 results
+[I 260111 15:52:46 app:1809] Search 'nift' returned 50 results
+[I 260111 15:52:47 app:1809] Search 'nifty' returned 50 results
+[I 260111 15:52:54 app:1809] Search 'nifty ' returned 50 results
+[I 260111 15:52:55 app:1809] Search 'nifty 2' returned 50 results
+[I 260111 15:52:56 app:1809] Search 'nifty 27' returned 50 results
+[I 260111 15:52:57 app:1809] Search 'nifty 27 ' returned 50 results
+[I 260111 15:52:57 app:1809] Search 'nifty 27 j' returned 0 results
+[I 260111 15:52:57 app:1809] Search 'nifty 27 ja' returned 0 results
+[I 260111 15:52:57 app:1809] Search 'nifty 27 jan' returned 0 results
+[I 260111 15:53:07 app:1809] Search 'nifty 27 ja' returned 0 results
+[I 260111 15:53:07 app:1809] Search 'nifty 27 j' returned 0 results
+[I 260111 15:53:07 app:1809] Search 'nifty 27 ' returned 50 results
+[I 260111 15:53:07 app:1809] Search 'nifty 27' returned 50 results
+[I 260111 15:53:07 app:1809] Search 'nifty 2' returned 50 results
+[I 260111 15:53:08 app:1809] Search 'nifty ' returned 50 results
+[I 260111 15:53:13 app:1809] Search 'nifty' returned 50 results
+[I 260111 15:53:13 app:1809] Search 'nifty ' returned 50 results
+[I 260111 15:53:20 app:1809] Search 'nifty j' returned 0 results
+[I 260111 15:53:20 app:1809] Search 'nifty ja' returned 0 results
+[I 260111 15:53:20 app:1809] Search 'nifty jan' returned 0 results
+[I 260111 15:53:22 app:1809] Search 'nifty ja' returned 0 results
+[I 260111 15:53:22 app:1809] Search 'nifty j' returned 0 results
+[I 260111 15:53:22 app:1809] Search 'nifty ' returned 50 results
+[I 260111 15:53:27 app:1809] Search 'nifty 2' returned 50 results
+[I 260111 15:53:27 app:1809] Search 'nifty 27' returned 50 results
+[I 260111 15:53:32 app:1809] Search 'nifty 2' returned 50 results
+[I 260111 15:53:32 app:1809] Search 'nifty ' returned 50 results
+[I 260111 15:53:33 app:1809] Search 'nifty' returned 50 results
+[I 260111 15:53:33 app:1809] Search 'nift' returned 50 results
+[I 260111 15:53:33 app:1809] Search 'nif' returned 50 results
+[I 260111 15:53:34 app:1809] Search 'ni' returned 50 results
+[I 260111 15:53:36 app:1809] Search 'Ni' returned 50 results
+[I 260111 15:53:36 app:1809] Search 'Nif' returned 50 results
+[I 260111 15:53:38 app:1809] Search 'Ni' returned 50 results
+[I 260111 15:53:43 app:1809] Search 'Ni' returned 50 results
+[I 260111 15:53:43 app:1809] Search 'Nif' returned 50 results
+[I 260111 15:53:43 app:1809] Search 'Nift' returned 50 results
+[I 260111 15:53:43 app:1809] Search 'Nifty' returned 50 results
+[I 260111 15:54:03 app:1809] Search 'Nift' returned 50 results
+[I 260111 15:54:04 app:1809] Search 'Nif' returned 50 results
+[I 260111 15:54:04 app:1809] Search 'Ni' returned 50 results
+[I 260111 15:54:05 app:1809] Search 'ja' returned 50 results
+[I 260111 15:54:05 app:1809] Search 'jan' returned 50 results
+[I 260111 15:59:33 app:201] Database initialized
+[I 260111 15:59:33 app:1702] Loaded 152689 instruments from shares.json
+[I 260111 15:59:33 app:109] Using cached access token
+[I 260111 15:59:34 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 15:59:34 app:1962] Starting server on port 8080...
+[I 260111 15:59:34 app:201] Database initialized
+[I 260111 15:59:34 app:1702] Loaded 152689 instruments from shares.json
+[I 260111 15:59:34 app:109] Using cached access token
+[I 260111 15:59:35 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 15:59:35 app:1962] Starting server on port 8080...
+[I 260111 15:59:42 app:1406] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 15:59:42 app:1411] Using 500 cached candles
+[I 260111 15:59:44 app:1824] Search 'ni' returned 50 results
+[I 260111 15:59:45 app:1824] Search 'nif' returned 50 results
+[I 260111 15:59:45 app:1824] Search 'nift' returned 50 results
+[I 260111 15:59:45 app:1824] Search 'nifty' returned 50 results
+[I 260111 15:59:47 app:1824] Search 'nifty ' returned 50 results
+[I 260111 15:59:49 app:1824] Search 'nifty 2' returned 50 results
+[I 260111 15:59:50 app:1824] Search 'nifty 27' returned 50 results
+[I 260111 15:59:53 app:1824] Search 'nifty 2' returned 50 results
+[I 260111 15:59:53 app:1824] Search 'nifty ' returned 50 results
+[I 260111 15:59:54 app:1824] Search 'nifty' returned 50 results
+[I 260111 15:59:56 app:1824] Search 'nifty ' returned 50 results
+[I 260111 15:59:56 app:1824] Search 'nifty 5' returned 50 results
+[I 260111 15:59:57 app:1824] Search 'nifty 50' returned 21 results
+[I 260111 16:00:07 app:1824] Search 'nifty 5' returned 50 results
+[I 260111 16:00:07 app:1824] Search 'nifty ' returned 50 results
+[I 260111 16:00:07 app:1824] Search 'nifty' returned 50 results
+[I 260111 16:00:08 app:1824] Search 'nifty ' returned 50 results
+[I 260111 16:00:10 app:1824] Search 'nifty b' returned 4 results
+[I 260111 16:00:10 app:1824] Search 'nifty be' returned 2 results
+[I 260111 16:00:11 app:1824] Search 'nifty bee' returned 2 results
+[I 260111 16:00:11 app:1824] Search 'nifty bees' returned 2 results
+[I 260111 16:00:13 app:1406] Fetching candles for NSE_EQ|INF204KB14I2, interval=day
+[I 260111 16:00:13 app:798] V3 API: NSE_EQ|INF204KB14I2, unit=days, interval=1, to=2026-01-11, from=None
+[I 260111 16:00:14 app:1418] Fetched 2476 candles from API
+[I 260111 16:02:22 app:201] Database initialized
+[I 260111 16:02:22 app:1710] Loaded 152689 instruments from shares.json
+[I 260111 16:02:22 app:109] Using cached access token
+[I 260111 16:02:23 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:02:23 app:1970] Starting server on port 8080...
+[I 260111 16:02:29 app:1406] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:02:29 app:1411] Using 500 cached candles
+[I 260111 16:02:33 app:201] Database initialized
+[I 260111 16:02:34 app:1734] Loaded 152689 instruments from shares.json
+[I 260111 16:02:34 app:109] Using cached access token
+[I 260111 16:02:34 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:02:34 app:1994] Starting server on port 8080...
+[I 260111 16:02:34 app:1856] Search 'sb' returned 50 results
+[I 260111 16:02:35 app:1856] Search 'sbi' returned 50 results
+[I 260111 16:02:35 app:1856] Search 'sbin' returned 50 results
+[I 260111 16:02:37 app:1406] Fetching candles for NSE_EQ|INE062A01020, interval=day
+[I 260111 16:02:37 app:1411] Using 500 cached candles
+[I 260111 16:02:46 app:1856] Search 'STATE BANK OF INDI' returned 50 results
+[I 260111 16:02:47 app:201] Database initialized
+[I 260111 16:02:48 app:1734] Loaded 152689 instruments from shares.json
+[I 260111 16:02:48 app:109] Using cached access token
+[I 260111 16:02:48 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:02:48 app:1994] Starting server on port 8080...
+[I 260111 16:02:48 app:1856] Search 'nifty' returned 50 results
+[I 260111 16:02:51 app:1856] Search 'nifty ' returned 50 results
+[I 260111 16:02:51 app:1856] Search 'nifty' returned 50 results
+[I 260111 16:02:52 app:1856] Search 'nift' returned 50 results
+[I 260111 16:02:52 app:1856] Search 'nif' returned 50 results
+[I 260111 16:02:52 app:1856] Search 'ni' returned 50 results
+[I 260111 16:02:55 app:1856] Search 'NI' returned 50 results
+[I 260111 16:02:56 app:1856] Search 'NIF' returned 50 results
+[I 260111 16:02:56 app:1856] Search 'NIFT' returned 50 results
+[I 260111 16:02:56 app:1856] Search 'NIFTY' returned 50 results
+[I 260111 16:02:56 app:1856] Search 'NIFTY ' returned 50 results
+[I 260111 16:02:58 app:1856] Search 'NIFTY 5' returned 50 results
+[I 260111 16:02:58 app:1856] Search 'NIFTY 50' returned 21 results
+[I 260111 16:03:03 app:1406] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:03:03 app:1411] Using 500 cached candles
+[I 260111 16:03:17 app:1406] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:03:17 app:1411] Using 500 cached candles
+[I 260111 16:03:18 app:1406] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:03:18 app:1411] Using 500 cached candles
+[I 260111 16:03:28 app:201] Database initialized
+[I 260111 16:03:28 app:1734] Loaded 152689 instruments from shares.json
+[I 260111 16:03:28 app:109] Using cached access token
+[I 260111 16:03:28 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:03:28 app:1994] Starting server on port 8080...
+[I 260111 16:03:33 app:1406] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:03:33 app:1411] Using 500 cached candles
+[I 260111 16:05:39 app:201] Database initialized
+[I 260111 16:05:39 app:1734] Loaded 152689 instruments from shares.json
+[I 260111 16:05:39 app:109] Using cached access token
+[I 260111 16:05:40 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:05:40 app:1994] Starting server on port 8080...
+[I 260111 16:05:40 app:201] Database initialized
+[I 260111 16:05:40 app:1734] Loaded 152689 instruments from shares.json
+[I 260111 16:05:40 app:109] Using cached access token
+[I 260111 16:05:41 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:05:41 app:1994] Starting server on port 8080...
+[I 260111 16:05:48 app:201] Database initialized
+[I 260111 16:05:48 app:1734] Loaded 152689 instruments from shares.json
+[I 260111 16:05:48 app:109] Using cached access token
+[I 260111 16:05:48 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:05:48 app:1994] Starting server on port 8080...
+[I 260111 16:05:49 app:201] Database initialized
+[I 260111 16:05:49 app:1734] Loaded 152689 instruments from shares.json
+[I 260111 16:05:49 app:109] Using cached access token
+[I 260111 16:05:49 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:05:49 app:1994] Starting server on port 8080...
+[I 260111 16:05:56 app:1406] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:05:56 app:1411] Using 500 cached candles
+[I 260111 16:09:33 app:201] Database initialized
+[I 260111 16:09:33 app:1734] Loaded 152689 instruments from shares.json
+[I 260111 16:09:33 app:109] Using cached access token
+[I 260111 16:09:33 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:09:33 app:2005] Starting server on port 8080...
+[I 260111 16:09:34 app:201] Database initialized
+[I 260111 16:09:34 app:1734] Loaded 152689 instruments from shares.json
+[I 260111 16:09:34 app:109] Using cached access token
+[I 260111 16:09:34 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:09:34 app:2005] Starting server on port 8080...
+[I 260111 16:09:38 app:1406] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:09:38 app:1411] Using 500 cached candles
+[I 260111 16:09:46 app:1905] Update strategy request: {'strategy': 'RANGE_BREAKOUT', 'enabled': False}
+[I 260111 16:09:46 app:1924] Strategy RANGE_BREAKOUT set to False
+[I 260111 16:09:46 app:1406] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:09:46 app:1411] Using 500 cached candles
+[I 260111 16:09:47 app:1905] Update strategy request: {'strategy': 'RSI_CROSS_30', 'enabled': False}
+[I 260111 16:09:47 app:1924] Strategy RSI_CROSS_30 set to False
+[I 260111 16:09:47 app:1406] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:09:47 app:1411] Using 500 cached candles
+[I 260111 16:11:51 app:201] Database initialized
+[I 260111 16:11:51 app:1738] Loaded 152689 instruments from shares.json
+[I 260111 16:11:51 app:109] Using cached access token
+[I 260111 16:11:51 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:11:51 app:2009] Starting server on port 8080...
+[I 260111 16:11:56 app:201] Database initialized
+[I 260111 16:11:57 app:1738] Loaded 152689 instruments from shares.json
+[I 260111 16:11:57 app:109] Using cached access token
+[I 260111 16:11:57 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:11:57 app:2009] Starting server on port 8080...
+[I 260111 16:12:54 app:201] Database initialized
+[I 260111 16:12:55 app:1738] Loaded 152689 instruments from shares.json
+[I 260111 16:12:55 app:109] Using cached access token
+[I 260111 16:12:55 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:12:55 app:2009] Starting server on port 8080...
+[I 260111 16:12:55 app:201] Database initialized
+[I 260111 16:12:56 app:1738] Loaded 152689 instruments from shares.json
+[I 260111 16:12:56 app:109] Using cached access token
+[I 260111 16:12:56 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:12:56 app:2009] Starting server on port 8080...
+[I 260111 16:12:59 app:1410] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:12:59 app:1415] Using 500 cached candles
+[I 260111 16:13:37 app:1909] Update strategy request: {'strategy': 'RANGE_BREAKOUT', 'enabled': False}
+[I 260111 16:13:37 app:1928] Strategy RANGE_BREAKOUT set to False
+[I 260111 16:13:37 app:1410] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:13:37 app:1415] Using 500 cached candles
+[I 260111 16:13:38 app:1909] Update strategy request: {'strategy': 'RSI_CROSS_30', 'enabled': False}
+[I 260111 16:13:38 app:1928] Strategy RSI_CROSS_30 set to False
+[I 260111 16:13:38 app:1410] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:13:38 app:1415] Using 500 cached candles
+[I 260111 16:17:49 app:201] Database initialized
+[I 260111 16:17:50 app:1738] Loaded 152689 instruments from shares.json
+[I 260111 16:17:50 app:109] Using cached access token
+[I 260111 16:17:50 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:17:50 app:2009] Starting server on port 8080...
+[I 260111 16:17:51 app:201] Database initialized
+[I 260111 16:17:51 app:1738] Loaded 152689 instruments from shares.json
+[I 260111 16:17:51 app:109] Using cached access token
+[I 260111 16:17:51 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:17:51 app:2009] Starting server on port 8080...
+[I 260111 16:17:59 app:201] Database initialized
+[I 260111 16:17:59 app:1738] Loaded 152689 instruments from shares.json
+[I 260111 16:17:59 app:109] Using cached access token
+[I 260111 16:18:00 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:18:00 app:2009] Starting server on port 8080...
+[I 260111 16:18:00 app:201] Database initialized
+[I 260111 16:18:01 app:1738] Loaded 152689 instruments from shares.json
+[I 260111 16:18:01 app:109] Using cached access token
+[I 260111 16:18:01 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:18:01 app:2009] Starting server on port 8080...
+[I 260111 16:18:24 app:1860] Search 'ni' returned 50 results
+[I 260111 16:18:25 app:1860] Search 'nif' returned 50 results
+[I 260111 16:18:25 app:1860] Search 'nift' returned 50 results
+[I 260111 16:18:25 app:1860] Search 'nifty' returned 50 results
+[I 260111 16:18:25 app:1860] Search 'nifty ' returned 50 results
+[I 260111 16:18:26 app:1860] Search 'nifty 2' returned 50 results
+[I 260111 16:18:26 app:1860] Search 'nifty 26' returned 50 results
+[I 260111 16:18:27 app:1860] Search 'nifty 260' returned 45 results
+[I 260111 16:18:27 app:1860] Search 'nifty 2600' returned 31 results
+[I 260111 16:18:27 app:1860] Search 'nifty 26000' returned 31 results
+[I 260111 16:18:32 app:1860] Search 'nifty 26000 ' returned 31 results
+[I 260111 16:18:33 app:1860] Search 'nifty 26000 C' returned 14 results
+[I 260111 16:18:33 app:1860] Search 'nifty 26000 CE' returned 14 results
+[I 260111 16:18:34 app:1860] Search 'nifty 26000 CE ' returned 14 results
+[I 260111 16:18:36 app:1860] Search 'nifty 26000 CE 2' returned 8 results
+[I 260111 16:18:37 app:1860] Search 'nifty 26000 CE 27' returned 2 results
+[I 260111 16:18:40 app:1410] Fetching candles for NSE_FO|58801, interval=day
+[I 260111 16:18:40 app:798] V3 API: NSE_FO|58801, unit=days, interval=1, to=2026-01-11, from=None
+[I 260111 16:18:41 app:1422] Fetched 51 candles from API
+[I 260111 16:18:49 app:1909] Update strategy request: {'strategy': 'RANGE_BREAKOUT', 'enabled': True}
+[I 260111 16:18:49 app:1928] Strategy RANGE_BREAKOUT set to True
+[I 260111 16:18:49 app:1410] Fetching candles for NSE_FO|58801, interval=day
+[I 260111 16:18:49 app:798] V3 API: NSE_FO|58801, unit=days, interval=1, to=2026-01-11, from=None
+[I 260111 16:18:50 app:1422] Fetched 51 candles from API
+[I 260111 16:18:58 app:1436] Fetching intraday data for NSE_FO|58801, interval=1minute
+[I 260111 16:18:58 app:823] V3 Intraday API: NSE_FO|58801, unit=minutes, interval=1
+[W 260111 16:18:58 app:1445] No intraday candles for NSE_FO|58801
+[I 260111 16:19:04 app:1410] Fetching candles for NSE_FO|58801, interval=5minute
+[I 260111 16:19:04 app:798] V3 API: NSE_FO|58801, unit=minutes, interval=5, to=2026-01-11, from=None
+[I 260111 16:19:04 app:1422] Fetched 1650 candles from API
+[I 260111 16:21:21 app:201] Database initialized
+[I 260111 16:21:22 app:1759] Loaded 152689 instruments from shares.json
+[I 260111 16:21:22 app:109] Using cached access token
+[I 260111 16:21:22 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:21:22 app:2030] Starting server on port 8080...
+[I 260111 16:24:25 app:201] Database initialized
+[I 260111 16:24:25 app:1759] Loaded 152689 instruments from shares.json
+[I 260111 16:24:25 app:109] Using cached access token
+[I 260111 16:24:25 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:24:25 app:2030] Starting server on port 8080...
+[I 260111 16:24:26 app:201] Database initialized
+[I 260111 16:24:26 app:1759] Loaded 152689 instruments from shares.json
+[I 260111 16:24:26 app:109] Using cached access token
+[I 260111 16:24:26 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:24:26 app:2030] Starting server on port 8080...
+[I 260111 16:24:29 app:1431] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:24:29 app:1436] Using 500 cached candles
+[I 260111 16:24:30 app:1431] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:24:30 app:1436] Using 500 cached candles
+[I 260111 16:25:01 app:1930] Update strategy request: {'strategy': 'RSI_CROSS_30', 'enabled': False}
+[I 260111 16:25:01 app:1949] Strategy RSI_CROSS_30 set to False
+[I 260111 16:25:01 app:1431] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:25:01 app:1436] Using 500 cached candles
+[I 260111 16:25:18 app:1930] Update strategy request: {'strategy': 'RSI_CROSS_70', 'enabled': False}
+[I 260111 16:25:18 app:1949] Strategy RSI_CROSS_70 set to False
+[I 260111 16:25:18 app:1431] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:25:18 app:1436] Using 500 cached candles
+[I 260111 16:25:21 app:1930] Update strategy request: {'strategy': 'RSI_CROSS_70', 'enabled': True}
+[I 260111 16:25:21 app:1949] Strategy RSI_CROSS_70 set to True
+[I 260111 16:25:21 app:1431] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:25:21 app:1436] Using 500 cached candles
+[I 260111 16:26:45 app:201] Database initialized
+[I 260111 16:26:45 app:1759] Loaded 152689 instruments from shares.json
+[I 260111 16:26:45 app:109] Using cached access token
+[I 260111 16:26:45 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:26:45 app:2030] Starting server on port 8080...
+[I 260111 16:26:46 app:201] Database initialized
+[I 260111 16:26:47 app:1759] Loaded 152689 instruments from shares.json
+[I 260111 16:26:47 app:109] Using cached access token
+[I 260111 16:26:47 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:26:47 app:2030] Starting server on port 8080...
+[I 260111 16:28:17 app:201] Database initialized
+[I 260111 16:28:17 app:1759] Loaded 152689 instruments from shares.json
+[I 260111 16:28:17 app:109] Using cached access token
+[I 260111 16:28:17 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:28:17 app:2030] Starting server on port 8080...
+[I 260111 16:28:18 app:201] Database initialized
+[I 260111 16:28:18 app:1759] Loaded 152689 instruments from shares.json
+[I 260111 16:28:18 app:109] Using cached access token
+[I 260111 16:28:18 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:28:18 app:2030] Starting server on port 8080...
+[I 260111 16:28:19 app:1431] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:28:19 app:1436] Using 500 cached candles
+[I 260111 16:28:44 app:1457] Fetching intraday data for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 16:28:44 app:823] V3 Intraday API: NSE_INDEX|Nifty 50, unit=minutes, interval=1
+[W 260111 16:28:44 app:1466] No intraday candles for NSE_INDEX|Nifty 50
+[I 260111 16:29:14 app:201] Database initialized
+[I 260111 16:29:14 app:1847] Loaded 152689 instruments from shares.json
+[I 260111 16:29:14 app:109] Using cached access token
+[I 260111 16:29:14 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:29:14 app:2118] Starting server on port 8080...
+[I 260111 16:29:19 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:29:19 app:1524] Using 500 cached candles
+[I 260111 16:29:23 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=1hour
+[I 260111 16:29:23 app:798] V3 API: NSE_INDEX|Nifty 50, unit=hours, interval=1, to=2026-01-11, from=None
+[I 260111 16:29:23 app:1531] Fetched 435 candles from API
+[I 260111 16:29:33 app:1545] Fetching intraday data for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 16:29:33 app:823] V3 Intraday API: NSE_INDEX|Nifty 50, unit=minutes, interval=1
+[W 260111 16:29:33 app:1554] No intraday candles for NSE_INDEX|Nifty 50
+[I 260111 16:29:40 app:201] Database initialized
+[I 260111 16:29:40 app:1847] Loaded 152689 instruments from shares.json
+[I 260111 16:29:40 app:109] Using cached access token
+[I 260111 16:29:40 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:29:40 app:2118] Starting server on port 8080...
+[I 260111 16:30:29 app:201] Database initialized
+[I 260111 16:30:30 app:1847] Loaded 152689 instruments from shares.json
+[I 260111 16:30:30 app:109] Using cached access token
+[I 260111 16:30:30 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:30:30 app:2118] Starting server on port 8080...
+[I 260111 16:30:31 app:201] Database initialized
+[I 260111 16:30:31 app:1847] Loaded 152689 instruments from shares.json
+[I 260111 16:30:31 app:109] Using cached access token
+[I 260111 16:30:31 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:30:31 app:2118] Starting server on port 8080...
+[I 260111 16:30:35 app:201] Database initialized
+[I 260111 16:30:35 app:1847] Loaded 152689 instruments from shares.json
+[I 260111 16:30:35 app:109] Using cached access token
+[I 260111 16:30:36 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:30:36 app:2118] Starting server on port 8080...
+[I 260111 16:32:20 app:201] Database initialized
+[I 260111 16:32:21 app:1847] Loaded 152689 instruments from shares.json
+[I 260111 16:32:21 app:109] Using cached access token
+[I 260111 16:32:21 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:32:21 app:2118] Starting server on port 8080...
+[I 260111 16:32:27 app:1545] Fetching intraday data for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 16:32:27 app:823] V3 Intraday API: NSE_INDEX|Nifty 50, unit=minutes, interval=1
+[W 260111 16:32:27 app:1554] No intraday candles for NSE_INDEX|Nifty 50
+[I 260111 16:32:43 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:32:43 app:1524] Using 500 cached candles
+[I 260111 16:32:53 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:32:53 app:1524] Using 500 cached candles
+[I 260111 16:32:54 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:32:54 app:1524] Using 500 cached candles
+[I 260111 16:32:55 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:32:55 app:1524] Using 500 cached candles
+[I 260111 16:33:06 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:33:06 app:1524] Using 500 cached candles
+[I 260111 16:33:15 app:201] Database initialized
+[I 260111 16:33:16 app:1847] Loaded 152689 instruments from shares.json
+[I 260111 16:33:16 app:109] Using cached access token
+[I 260111 16:33:16 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:33:16 app:2118] Starting server on port 8080...
+[I 260111 16:33:16 app:201] Database initialized
+[I 260111 16:33:17 app:1847] Loaded 152689 instruments from shares.json
+[I 260111 16:33:17 app:109] Using cached access token
+[I 260111 16:33:17 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:33:17 app:2118] Starting server on port 8080...
+[I 260111 16:33:18 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:33:18 app:1524] Using 500 cached candles
+[I 260111 16:33:29 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:33:29 app:1524] Using 500 cached candles
+[I 260111 16:33:31 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:33:31 app:1524] Using 500 cached candles
+[I 260111 16:33:31 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:33:31 app:1524] Using 500 cached candles
+[I 260111 16:33:32 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:33:32 app:1524] Using 500 cached candles
+[I 260111 16:33:54 app:1969] Search 'ni' returned 50 results
+[I 260111 16:33:54 app:1969] Search 'nif' returned 50 results
+[I 260111 16:33:55 app:1969] Search 'nift' returned 50 results
+[I 260111 16:33:55 app:1969] Search 'nifty' returned 50 results
+[I 260111 16:33:56 app:1969] Search 'nifty ' returned 50 results
+[I 260111 16:33:57 app:1969] Search 'nifty 5' returned 50 results
+[I 260111 16:33:57 app:1969] Search 'nifty 50' returned 21 results
+[I 260111 16:34:00 app:1519] Fetching candles for NSE_INDEX|Nifty 500, interval=day
+[I 260111 16:34:00 app:798] V3 API: NSE_INDEX|Nifty 500, unit=days, interval=1, to=2026-01-11, from=None
+[I 260111 16:34:01 app:1531] Fetched 2478 candles from API
+[I 260111 16:34:38 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:34:38 app:1524] Using 500 cached candles
+[I 260111 16:34:58 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:34:58 app:1524] Using 500 cached candles
+[I 260111 16:35:00 app:2018] Update strategy request: {'strategy': 'RANGE_BREAKOUT', 'enabled': False}
+[I 260111 16:35:00 app:2037] Strategy RANGE_BREAKOUT set to False
+[I 260111 16:35:00 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:35:00 app:1524] Using 500 cached candles
+[I 260111 16:35:01 app:2018] Update strategy request: {'strategy': 'RSI_CROSS_30', 'enabled': False}
+[I 260111 16:35:01 app:2037] Strategy RSI_CROSS_30 set to False
+[I 260111 16:35:01 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:35:01 app:1524] Using 500 cached candles
+[I 260111 16:35:02 app:2018] Update strategy request: {'strategy': 'RSI_CROSS_70', 'enabled': False}
+[I 260111 16:35:02 app:2037] Strategy RSI_CROSS_70 set to False
+[I 260111 16:35:02 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:35:02 app:1524] Using 500 cached candles
+[I 260111 16:35:04 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:35:04 app:1524] Using 500 cached candles
+[I 260111 16:35:09 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:35:09 app:1524] Using 500 cached candles
+[I 260111 16:35:12 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=month
+[I 260111 16:35:12 app:798] V3 API: NSE_INDEX|Nifty 50, unit=months, interval=1, to=2026-01-11, from=None
+[I 260111 16:35:12 app:1531] Fetched 313 candles from API
+[I 260111 16:35:14 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=5minute
+[I 260111 16:35:14 app:798] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=5, to=2026-01-11, from=None
+[I 260111 16:35:14 app:1531] Fetched 1650 candles from API
+[I 260111 16:35:15 app:1545] Fetching intraday data for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 16:35:15 app:823] V3 Intraday API: NSE_INDEX|Nifty 50, unit=minutes, interval=1
+[W 260111 16:35:15 app:1554] No intraday candles for NSE_INDEX|Nifty 50
+[I 260111 16:35:28 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:35:28 app:1524] Using 500 cached candles
+[I 260111 16:36:20 app:201] Database initialized
+[I 260111 16:36:21 app:1847] Loaded 152689 instruments from shares.json
+[I 260111 16:36:21 app:109] Using cached access token
+[I 260111 16:36:21 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:36:21 app:2118] Starting server on port 8080...
+[I 260111 16:36:21 app:201] Database initialized
+[I 260111 16:36:22 app:1847] Loaded 152689 instruments from shares.json
+[I 260111 16:36:22 app:109] Using cached access token
+[I 260111 16:36:22 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:36:22 app:2118] Starting server on port 8080...
+[I 260111 16:36:25 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:36:25 app:1524] Using 500 cached candles
+[I 260111 16:36:57 app:2018] Update strategy request: {'strategy': 'RSI_CROSS_70', 'enabled': False}
+[I 260111 16:36:57 app:2037] Strategy RSI_CROSS_70 set to False
+[I 260111 16:36:57 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:36:57 app:1524] Using 500 cached candles
+[I 260111 16:36:58 app:2018] Update strategy request: {'strategy': 'RSI_CROSS_30', 'enabled': False}
+[I 260111 16:36:58 app:2037] Strategy RSI_CROSS_30 set to False
+[I 260111 16:36:58 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:36:58 app:1524] Using 500 cached candles
+[I 260111 16:37:30 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 16:37:30 app:1524] Using 500 cached candles
+[I 260111 16:38:07 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=15minute
+[I 260111 16:38:07 app:798] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=15, to=2026-01-11, from=None
+[I 260111 16:38:07 app:1531] Fetched 550 candles from API
+[I 260111 16:38:28 app:1545] Fetching intraday data for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 16:38:28 app:823] V3 Intraday API: NSE_INDEX|Nifty 50, unit=minutes, interval=1
+[W 260111 16:38:28 app:1554] No intraday candles for NSE_INDEX|Nifty 50
+[I 260111 16:38:50 app:1519] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:38:50 app:1524] Using 500 cached candles
+[I 260111 16:39:05 app:1545] Fetching intraday data for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 16:39:05 app:823] V3 Intraday API: NSE_INDEX|Nifty 50, unit=minutes, interval=1
+[W 260111 16:39:05 app:1554] No intraday candles for NSE_INDEX|Nifty 50
+[I 260111 16:44:12 app:201] Database initialized
+[I 260111 16:44:12 app:1875] Loaded 152689 instruments from shares.json
+[I 260111 16:44:12 app:109] Using cached access token
+[I 260111 16:44:12 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:44:12 app:2146] Starting server on port 8080...
+[I 260111 16:44:13 app:201] Database initialized
+[I 260111 16:44:13 app:1875] Loaded 152689 instruments from shares.json
+[I 260111 16:44:13 app:109] Using cached access token
+[I 260111 16:44:13 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:44:13 app:2146] Starting server on port 8080...
+[I 260111 16:44:15 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:44:15 app:1552] Using 500 cached candles
+[I 260111 16:44:20 app:201] Database initialized
+[I 260111 16:44:21 app:1875] Loaded 152689 instruments from shares.json
+[I 260111 16:44:21 app:109] Using cached access token
+[I 260111 16:44:21 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:44:21 app:2146] Starting server on port 8080...
+[I 260111 16:44:21 app:2046] Update strategy request: {'strategy': 'RSI_CROSS_70', 'enabled': False}
+[I 260111 16:44:21 app:2065] Strategy RSI_CROSS_70 set to False
+[I 260111 16:44:21 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:44:21 app:1552] Using 500 cached candles
+[I 260111 16:44:22 app:2046] Update strategy request: {'strategy': 'RSI_CROSS_30', 'enabled': False}
+[I 260111 16:44:22 app:2065] Strategy RSI_CROSS_30 set to False
+[I 260111 16:44:22 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:44:22 app:1552] Using 500 cached candles
+[I 260111 16:45:00 app:1573] Fetching intraday data for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 16:45:00 app:823] V3 Intraday API: NSE_INDEX|Nifty 50, unit=minutes, interval=1
+[W 260111 16:45:00 app:1582] No intraday candles for NSE_INDEX|Nifty 50
+[I 260111 16:45:06 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=5minute
+[I 260111 16:45:06 app:1552] Using 500 cached candles
+[I 260111 16:47:36 app:201] Database initialized
+[I 260111 16:47:37 app:1897] Loaded 152689 instruments from shares.json
+[I 260111 16:47:37 app:109] Using cached access token
+[I 260111 16:47:37 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:47:37 app:2168] Starting server on port 8080...
+[I 260111 16:47:49 app:201] Database initialized
+[I 260111 16:47:50 app:1897] Loaded 152689 instruments from shares.json
+[I 260111 16:47:50 app:109] Using cached access token
+[I 260111 16:47:50 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:47:50 app:2168] Starting server on port 8080...
+[I 260111 16:47:54 app:201] Database initialized
+[I 260111 16:47:54 app:1897] Loaded 152689 instruments from shares.json
+[I 260111 16:47:54 app:109] Using cached access token
+[I 260111 16:47:54 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:47:54 app:2168] Starting server on port 8080...
+[I 260111 16:47:58 app:201] Database initialized
+[I 260111 16:47:59 app:1897] Loaded 152689 instruments from shares.json
+[I 260111 16:47:59 app:109] Using cached access token
+[I 260111 16:47:59 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:47:59 app:2168] Starting server on port 8080...
+[I 260111 16:47:59 app:201] Database initialized
+[I 260111 16:48:00 app:1897] Loaded 152689 instruments from shares.json
+[I 260111 16:48:00 app:109] Using cached access token
+[I 260111 16:48:00 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:48:00 app:2168] Starting server on port 8080...
+[I 260111 16:48:48 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:48:48 app:1573] Using 500 cached candles
+[I 260111 16:50:23 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:50:23 app:1573] Using 500 cached candles
+[I 260111 16:50:33 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 16:50:33 app:1577] Fetching from API: NSE_INDEX|Nifty 50, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 16:50:33 app:798] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 16:50:33 app:1581] Fetched 3750 candles from API
+[I 260111 16:50:50 app:201] Database initialized
+[I 260111 16:50:51 app:1897] Loaded 152689 instruments from shares.json
+[I 260111 16:50:51 app:109] Using cached access token
+[I 260111 16:50:51 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:50:51 app:2168] Starting server on port 8080...
+[I 260111 16:50:51 app:201] Database initialized
+[I 260111 16:50:52 app:1897] Loaded 152689 instruments from shares.json
+[I 260111 16:50:52 app:109] Using cached access token
+[I 260111 16:50:52 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:50:52 app:2168] Starting server on port 8080...
+[I 260111 16:51:08 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:51:08 app:1573] Using 500 cached candles
+[I 260111 16:51:12 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 16:51:12 app:1577] Fetching from API: NSE_INDEX|Nifty 50, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 16:51:12 app:798] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 16:51:12 app:1581] Fetched 3750 candles from API
+[I 260111 16:51:24 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=5minute
+[I 260111 16:51:24 app:1577] Fetching from API: NSE_INDEX|Nifty 50, interval=5minute, from=2025-12-27, to=2026-01-11
+[I 260111 16:51:24 app:798] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=5, to=2026-01-11, from=2025-12-27
+[I 260111 16:51:24 app:1581] Fetched 750 candles from API
+[I 260111 16:51:31 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=15minute
+[I 260111 16:51:31 app:1577] Fetching from API: NSE_INDEX|Nifty 50, interval=15minute, from=2025-12-27, to=2026-01-11
+[I 260111 16:51:31 app:798] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=15, to=2026-01-11, from=2025-12-27
+[I 260111 16:51:31 app:1581] Fetched 250 candles from API
+[I 260111 16:51:55 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 16:51:55 app:1577] Fetching from API: NSE_INDEX|Nifty 50, interval=30minute, from=2025-12-27, to=2026-01-11
+[I 260111 16:51:55 app:798] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=30, to=2026-01-11, from=2025-12-27
+[I 260111 16:51:55 app:1581] Fetched 130 candles from API
+[I 260111 16:52:17 app:2068] Update strategy request: {'strategy': 'RSI_CROSS_70', 'enabled': False}
+[I 260111 16:52:17 app:2087] Strategy RSI_CROSS_70 set to False
+[I 260111 16:52:17 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 16:52:17 app:1577] Fetching from API: NSE_INDEX|Nifty 50, interval=30minute, from=2025-12-27, to=2026-01-11
+[I 260111 16:52:17 app:798] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=30, to=2026-01-11, from=2025-12-27
+[I 260111 16:52:17 app:1581] Fetched 130 candles from API
+[I 260111 16:52:18 app:2068] Update strategy request: {'strategy': 'RSI_CROSS_30', 'enabled': False}
+[I 260111 16:52:18 app:2087] Strategy RSI_CROSS_30 set to False
+[I 260111 16:52:18 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 16:52:18 app:1577] Fetching from API: NSE_INDEX|Nifty 50, interval=30minute, from=2025-12-27, to=2026-01-11
+[I 260111 16:52:18 app:798] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=30, to=2026-01-11, from=2025-12-27
+[I 260111 16:52:18 app:1581] Fetched 130 candles from API
+[I 260111 16:52:27 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=1hour
+[I 260111 16:52:27 app:1573] Using 435 cached candles
+[I 260111 16:52:58 app:1547] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 16:52:58 app:1573] Using 500 cached candles
+[I 260111 16:53:50 app:201] Database initialized
+[I 260111 16:53:50 app:1897] Loaded 152689 instruments from shares.json
+[I 260111 16:53:50 app:109] Using cached access token
+[I 260111 16:53:50 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:53:50 app:2168] Starting server on port 8080...
+[I 260111 16:53:52 app:201] Database initialized
+[I 260111 16:53:52 app:1897] Loaded 152689 instruments from shares.json
+[I 260111 16:53:52 app:109] Using cached access token
+[I 260111 16:53:53 app:394] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 16:53:53 app:2168] Starting server on port 8080...
+[I 260111 17:09:28 app:307] Database initialized
+[I 260111 17:09:28 app:2080] Loaded 152689 instruments from shares.json
+[I 260111 17:09:28 app:134] Using cached access token
+[I 260111 17:09:28 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:09:28 app:2351] Starting server on port 8080...
+[I 260111 17:09:29 app:307] Database initialized
+[I 260111 17:09:29 app:2080] Loaded 152689 instruments from shares.json
+[I 260111 17:09:29 app:134] Using cached access token
+[I 260111 17:09:29 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:09:29 app:2351] Starting server on port 8080...
+[I 260111 17:09:39 app:1702] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:09:39 app:1728] Using 500 cached candles
+[I 260111 17:10:14 app:1702] Fetching candles for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 17:10:14 app:1732] Fetching from API: NSE_INDEX|Nifty 50, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:10:14 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 17:10:14 app:1736] Fetched 3750 candles from API
+[I 260111 17:11:09 app:1702] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:11:09 app:1728] Using 500 cached candles
+[I 260111 17:11:10 app:1702] Fetching candles for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 17:11:10 app:1732] Fetching from API: NSE_INDEX|Nifty 50, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:11:10 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 17:11:10 app:1736] Fetched 3750 candles from API
+[I 260111 17:11:14 app:1702] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:11:14 app:1728] Using 500 cached candles
+[I 260111 17:11:15 app:1702] Fetching candles for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 17:11:15 app:1732] Fetching from API: NSE_INDEX|Nifty 50, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:11:15 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 17:11:15 app:1736] Fetched 3750 candles from API
+[I 260111 17:11:20 app:1702] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:11:20 app:1728] Using 500 cached candles
+[I 260111 17:11:23 app:1702] Fetching candles for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 17:11:23 app:1732] Fetching from API: NSE_INDEX|Nifty 50, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:11:23 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 17:11:24 app:1736] Fetched 3750 candles from API
+[I 260111 17:11:26 app:1702] Fetching candles for NSE_INDEX|Nifty 50, interval=5minute
+[I 260111 17:11:26 app:1732] Fetching from API: NSE_INDEX|Nifty 50, interval=5minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:11:26 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=5, to=2026-01-11, from=2025-12-27
+[I 260111 17:11:26 app:1736] Fetched 750 candles from API
+[I 260111 17:11:39 app:1702] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:11:39 app:1728] Using 500 cached candles
+[I 260111 17:11:50 app:1702] Fetching candles for NSE_INDEX|Nifty 50, interval=5minute
+[I 260111 17:11:50 app:1732] Fetching from API: NSE_INDEX|Nifty 50, interval=5minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:11:50 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=5, to=2026-01-11, from=2025-12-27
+[I 260111 17:11:50 app:1736] Fetched 750 candles from API
+[I 260111 17:13:36 app:307] Database initialized
+[I 260111 17:13:37 app:2103] Loaded 152689 instruments from shares.json
+[I 260111 17:13:37 app:134] Using cached access token
+[I 260111 17:13:37 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:13:37 app:2374] Starting server on port 8080...
+[I 260111 17:14:06 app:307] Database initialized
+[I 260111 17:14:06 app:2103] Loaded 152689 instruments from shares.json
+[I 260111 17:14:06 app:134] Using cached access token
+[I 260111 17:14:06 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:14:06 app:2374] Starting server on port 8080...
+[I 260111 17:14:41 app:1725] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:14:41 app:1751] Using 500 cached candles
+[I 260111 17:15:28 app:1725] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:15:28 app:1751] Using 500 cached candles
+[I 260111 17:15:30 app:1725] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:15:30 app:1751] Using 500 cached candles
+[I 260111 17:16:39 app:307] Database initialized
+[I 260111 17:16:39 app:2103] Loaded 152689 instruments from shares.json
+[I 260111 17:16:39 app:134] Using cached access token
+[I 260111 17:16:39 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:16:39 app:2374] Starting server on port 8080...
+[I 260111 17:19:54 app:307] Database initialized
+[I 260111 17:19:55 app:2103] Loaded 152689 instruments from shares.json
+[I 260111 17:19:55 app:134] Using cached access token
+[I 260111 17:19:55 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:19:55 app:2374] Starting server on port 8080...
+[I 260111 17:19:55 app:307] Database initialized
+[I 260111 17:19:56 app:2103] Loaded 152689 instruments from shares.json
+[I 260111 17:19:56 app:134] Using cached access token
+[I 260111 17:19:56 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:19:56 app:2374] Starting server on port 8080...
+[I 260111 17:19:58 app:307] Database initialized
+[I 260111 17:19:58 app:2103] Loaded 152689 instruments from shares.json
+[I 260111 17:19:58 app:134] Using cached access token
+[I 260111 17:19:58 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:19:58 app:2374] Starting server on port 8080...
+[I 260111 17:20:01 app:307] Database initialized
+[I 260111 17:20:02 app:2103] Loaded 152689 instruments from shares.json
+[I 260111 17:20:02 app:134] Using cached access token
+[I 260111 17:20:02 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:20:02 app:2374] Starting server on port 8080...
+[I 260111 17:20:02 app:307] Database initialized
+[I 260111 17:20:03 app:2103] Loaded 152689 instruments from shares.json
+[I 260111 17:20:03 app:134] Using cached access token
+[I 260111 17:20:03 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:20:03 app:2374] Starting server on port 8080...
+[I 260111 17:20:19 app:1725] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:20:19 app:1751] Using 500 cached candles
+[I 260111 17:21:21 app:1725] Fetching candles for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 17:21:21 app:1755] Fetching from API: NSE_INDEX|Nifty 50, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:21:21 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 17:21:22 app:1759] Fetched 3750 candles from API
+[I 260111 17:22:06 app:1725] Fetching candles for NSE_INDEX|Nifty 50, interval=5minute
+[I 260111 17:22:06 app:1755] Fetching from API: NSE_INDEX|Nifty 50, interval=5minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:22:06 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=5, to=2026-01-11, from=2025-12-27
+[I 260111 17:22:06 app:1759] Fetched 750 candles from API
+[I 260111 17:22:17 app:2225] Search 'sb' returned 50 results
+[I 260111 17:22:17 app:2225] Search 'sbi' returned 50 results
+[I 260111 17:22:17 app:2225] Search 'sbin' returned 50 results
+[I 260111 17:22:18 app:1725] Fetching candles for NSE_EQ|INE062A01020, interval=5minute
+[I 260111 17:22:18 app:1755] Fetching from API: NSE_EQ|INE062A01020, interval=5minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:22:18 app:904] V3 API: NSE_EQ|INE062A01020, unit=minutes, interval=5, to=2026-01-11, from=2025-12-27
+[I 260111 17:22:18 app:1759] Fetched 750 candles from API
+[I 260111 17:24:12 app:1725] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:24:12 app:1751] Using 500 cached candles
+[I 260111 17:24:17 app:2225] Search 'sb' returned 50 results
+[I 260111 17:24:17 app:2225] Search 'sbi' returned 50 results
+[I 260111 17:24:17 app:2225] Search 'sbin' returned 50 results
+[I 260111 17:24:19 app:1725] Fetching candles for NSE_EQ|INE062A01020, interval=day
+[I 260111 17:24:19 app:1751] Using 500 cached candles
+[I 260111 17:27:13 app:307] Database initialized
+[I 260111 17:27:13 app:2104] Loaded 152689 instruments from shares.json
+[I 260111 17:27:13 app:134] Using cached access token
+[I 260111 17:27:14 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:27:14 app:2375] Starting server on port 8080...
+[I 260111 17:27:28 app:307] Database initialized
+[I 260111 17:27:28 app:2095] Loaded 152689 instruments from shares.json
+[I 260111 17:27:28 app:134] Using cached access token
+[I 260111 17:27:28 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:27:28 app:2366] Starting server on port 8080...
+[I 260111 17:27:44 app:307] Database initialized
+[I 260111 17:27:44 app:2095] Loaded 152689 instruments from shares.json
+[I 260111 17:27:44 app:134] Using cached access token
+[I 260111 17:27:44 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:27:44 app:2366] Starting server on port 8080...
+[I 260111 17:27:46 app:307] Database initialized
+[I 260111 17:27:47 app:2095] Loaded 152689 instruments from shares.json
+[I 260111 17:27:47 app:134] Using cached access token
+[I 260111 17:27:47 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:27:47 app:2366] Starting server on port 8080...
+[I 260111 17:27:54 app:307] Database initialized
+[I 260111 17:27:54 app:2095] Loaded 152689 instruments from shares.json
+[I 260111 17:27:54 app:134] Using cached access token
+[I 260111 17:27:54 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:27:54 app:2366] Starting server on port 8080...
+[I 260111 17:27:55 app:307] Database initialized
+[I 260111 17:27:55 app:2095] Loaded 152689 instruments from shares.json
+[I 260111 17:27:55 app:134] Using cached access token
+[I 260111 17:27:55 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:27:55 app:2366] Starting server on port 8080...
+[I 260111 17:27:58 app:1717] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:27:58 app:1743] Using 500 cached candles
+[I 260111 17:28:33 app:307] Database initialized
+[I 260111 17:28:34 app:2095] Loaded 152689 instruments from shares.json
+[I 260111 17:28:34 app:134] Using cached access token
+[I 260111 17:28:34 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:28:34 app:2366] Starting server on port 8080...
+[I 260111 17:28:38 app:1717] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:28:38 app:1743] Using 500 cached candles
+[I 260111 17:28:56 app:1717] Fetching candles for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 17:28:56 app:1747] Fetching from API: NSE_INDEX|Nifty 50, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:28:56 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 17:28:56 app:1751] Fetched 3750 candles from API
+[I 260111 17:30:08 app:307] Database initialized
+[I 260111 17:30:09 app:2112] Loaded 152689 instruments from shares.json
+[I 260111 17:30:09 app:134] Using cached access token
+[I 260111 17:30:09 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:30:09 app:2383] Starting server on port 8080...
+[I 260111 17:30:31 app:307] Database initialized
+[I 260111 17:30:32 app:2119] Loaded 152689 instruments from shares.json
+[I 260111 17:30:32 app:134] Using cached access token
+[I 260111 17:30:32 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:30:32 app:2390] Starting server on port 8080...
+[I 260111 17:30:58 app:307] Database initialized
+[I 260111 17:30:58 app:2119] Loaded 152689 instruments from shares.json
+[I 260111 17:30:58 app:134] Using cached access token
+[I 260111 17:30:59 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:30:59 app:2390] Starting server on port 8080...
+[I 260111 17:31:51 app:307] Database initialized
+[I 260111 17:31:51 app:2119] Loaded 152689 instruments from shares.json
+[I 260111 17:31:51 app:134] Using cached access token
+[I 260111 17:31:51 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:31:51 app:2390] Starting server on port 8080...
+[I 260111 17:31:57 app:307] Database initialized
+[I 260111 17:31:57 app:2119] Loaded 152689 instruments from shares.json
+[I 260111 17:31:57 app:134] Using cached access token
+[I 260111 17:31:57 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:31:57 app:2390] Starting server on port 8080...
+[I 260111 17:31:58 app:307] Database initialized
+[I 260111 17:31:58 app:2119] Loaded 152689 instruments from shares.json
+[I 260111 17:31:58 app:134] Using cached access token
+[I 260111 17:31:58 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:31:58 app:2390] Starting server on port 8080...
+[I 260111 17:32:02 app:1734] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:32:02 app:1760] Using 500 cached candles
+[I 260111 17:32:06 app:1734] Fetching candles for NSE_INDEX|Nifty 50, interval=1minute
+[I 260111 17:32:06 app:1764] Fetching from API: NSE_INDEX|Nifty 50, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:32:06 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 17:32:06 app:1768] Fetched 3750 candles from API
+[I 260111 17:32:18 app:1734] Fetching candles for NSE_INDEX|Nifty 50, interval=5minute
+[I 260111 17:32:18 app:1764] Fetching from API: NSE_INDEX|Nifty 50, interval=5minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:32:18 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=5, to=2026-01-11, from=2025-12-27
+[I 260111 17:32:18 app:1768] Fetched 750 candles from API
+[I 260111 17:32:31 app:1734] Fetching candles for NSE_INDEX|Nifty 50, interval=15minute
+[I 260111 17:32:31 app:1764] Fetching from API: NSE_INDEX|Nifty 50, interval=15minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:32:31 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=15, to=2026-01-11, from=2025-12-27
+[I 260111 17:32:32 app:1768] Fetched 250 candles from API
+[I 260111 17:33:38 app:1734] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 17:33:38 app:1764] Fetching from API: NSE_INDEX|Nifty 50, interval=30minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:33:38 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=30, to=2026-01-11, from=2025-12-27
+[I 260111 17:33:38 app:1768] Fetched 130 candles from API
+[I 260111 17:33:59 app:2241] Search 'ni' returned 50 results
+[I 260111 17:34:02 app:2241] Search 'ni' returned 50 results
+[I 260111 17:34:02 app:2241] Search 'nif' returned 50 results
+[I 260111 17:34:02 app:2241] Search 'nift' returned 50 results
+[I 260111 17:34:03 app:2241] Search 'nifty' returned 50 results
+[I 260111 17:34:03 app:2241] Search 'nifty ' returned 50 results
+[I 260111 17:34:06 app:2241] Search 'nifty 2' returned 50 results
+[I 260111 17:34:07 app:2241] Search 'nifty 26' returned 50 results
+[I 260111 17:34:07 app:2241] Search 'nifty 260' returned 45 results
+[I 260111 17:34:07 app:2241] Search 'nifty 2600' returned 31 results
+[I 260111 17:34:09 app:2241] Search 'nifty 26000' returned 31 results
+[I 260111 17:34:13 app:2241] Search 'nifty 26000C' returned 0 results
+[I 260111 17:34:13 app:2241] Search 'nifty 26000CE' returned 0 results
+[I 260111 17:34:14 app:2241] Search 'nifty 26000C' returned 0 results
+[I 260111 17:34:14 app:2241] Search 'nifty 26000' returned 31 results
+[I 260111 17:34:14 app:2241] Search 'nifty 26000 ' returned 31 results
+[I 260111 17:34:15 app:2241] Search 'nifty 26000 c' returned 14 results
+[I 260111 17:34:16 app:2241] Search 'nifty 26000 ' returned 31 results
+[I 260111 17:34:16 app:2241] Search 'nifty 26000 C' returned 14 results
+[I 260111 17:34:17 app:2241] Search 'nifty 26000 CE' returned 14 results
+[I 260111 17:34:17 app:2241] Search 'nifty 26000 CE ' returned 14 results
+[I 260111 17:34:22 app:1734] Fetching candles for NSE_FO|47625, interval=30minute
+[I 260111 17:34:22 app:1764] Fetching from API: NSE_FO|47625, interval=30minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:34:22 app:904] V3 API: NSE_FO|47625, unit=minutes, interval=30, to=2026-01-11, from=2025-12-27
+[I 260111 17:34:22 app:1768] Fetched 130 candles from API
+[I 260111 17:34:26 app:1734] Fetching candles for NSE_FO|47625, interval=1hour
+[I 260111 17:34:26 app:1764] Fetching from API: NSE_FO|47625, interval=1hour, from=2025-12-12, to=2026-01-11
+[I 260111 17:34:26 app:904] V3 API: NSE_FO|47625, unit=hours, interval=1, to=2026-01-11, from=2025-12-12
+[I 260111 17:34:26 app:1768] Fetched 115 candles from API
+[I 260111 17:35:39 app:1734] Fetching candles for NSE_FO|47625, interval=1minute
+[I 260111 17:35:39 app:1764] Fetching from API: NSE_FO|47625, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:35:39 app:904] V3 API: NSE_FO|47625, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 17:35:39 app:1768] Fetched 3747 candles from API
+[I 260111 17:36:03 app:2290] Update strategy request: {'strategy': 'RANGE_BREAKOUT', 'enabled': False}
+[I 260111 17:36:03 app:2309] Strategy RANGE_BREAKOUT set to False
+[I 260111 17:36:03 app:1734] Fetching candles for NSE_FO|47625, interval=1minute
+[I 260111 17:36:03 app:1764] Fetching from API: NSE_FO|47625, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:36:03 app:904] V3 API: NSE_FO|47625, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 17:36:03 app:1768] Fetched 3747 candles from API
+[I 260111 17:36:07 app:2290] Update strategy request: {'strategy': 'RANGE_BREAKOUT', 'enabled': True}
+[I 260111 17:36:07 app:2309] Strategy RANGE_BREAKOUT set to True
+[I 260111 17:36:07 app:1734] Fetching candles for NSE_FO|47625, interval=1minute
+[I 260111 17:36:07 app:1764] Fetching from API: NSE_FO|47625, interval=1minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:36:07 app:904] V3 API: NSE_FO|47625, unit=minutes, interval=1, to=2026-01-11, from=2025-12-27
+[I 260111 17:36:07 app:1768] Fetched 3747 candles from API
+[I 260111 17:36:15 app:1734] Fetching candles for NSE_FO|47625, interval=15minute
+[I 260111 17:36:15 app:1764] Fetching from API: NSE_FO|47625, interval=15minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:36:15 app:904] V3 API: NSE_FO|47625, unit=minutes, interval=15, to=2026-01-11, from=2025-12-27
+[I 260111 17:36:15 app:1768] Fetched 250 candles from API
+[I 260111 17:36:16 app:1734] Fetching candles for NSE_FO|47625, interval=30minute
+[I 260111 17:36:16 app:1764] Fetching from API: NSE_FO|47625, interval=30minute, from=2025-12-27, to=2026-01-11
+[I 260111 17:36:16 app:904] V3 API: NSE_FO|47625, unit=minutes, interval=30, to=2026-01-11, from=2025-12-27
+[I 260111 17:36:16 app:1768] Fetched 130 candles from API
+[I 260111 17:38:03 app:307] Database initialized
+[I 260111 17:38:04 app:2135] Loaded 152689 instruments from shares.json
+[I 260111 17:38:04 app:134] Using cached access token
+[I 260111 17:38:04 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:38:04 app:2406] Starting server on port 8080...
+[I 260111 17:38:21 app:307] Database initialized
+[I 260111 17:38:22 app:2135] Loaded 152689 instruments from shares.json
+[I 260111 17:38:22 app:134] Using cached access token
+[I 260111 17:38:22 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:38:22 app:2406] Starting server on port 8080...
+[I 260111 17:39:33 app:307] Database initialized
+[I 260111 17:39:33 app:2135] Loaded 152689 instruments from shares.json
+[I 260111 17:39:33 app:134] Using cached access token
+[I 260111 17:39:33 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:39:33 app:2406] Starting server on port 8080...
+[I 260111 17:39:52 app:307] Database initialized
+[I 260111 17:39:53 app:2135] Loaded 152689 instruments from shares.json
+[I 260111 17:39:53 app:134] Using cached access token
+[I 260111 17:39:53 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:39:53 app:2406] Starting server on port 8080...
+[I 260111 17:39:53 app:307] Database initialized
+[I 260111 17:39:54 app:2135] Loaded 152689 instruments from shares.json
+[I 260111 17:39:54 app:134] Using cached access token
+[I 260111 17:39:54 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:39:54 app:2406] Starting server on port 8080...
+[I 260111 17:40:37 app:1734] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:40:37 app:1776] Using 500 cached candles
+[I 260111 17:40:39 app:1734] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 17:40:39 app:1780] Fetching from API: NSE_INDEX|Nifty 50, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 17:40:39 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 17:40:39 app:1784] Fetched 715 candles from API
+[I 260111 17:41:06 app:2306] Update strategy request: {'strategy': 'RANGE_BREAKOUT', 'enabled': False}
+[I 260111 17:41:06 app:2325] Strategy RANGE_BREAKOUT set to False
+[I 260111 17:41:06 app:1734] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 17:41:06 app:1780] Fetching from API: NSE_INDEX|Nifty 50, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 17:41:06 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 17:41:06 app:1784] Fetched 715 candles from API
+[I 260111 17:41:08 app:2306] Update strategy request: {'strategy': 'RSI_CROSS_30', 'enabled': True}
+[I 260111 17:41:08 app:2325] Strategy RSI_CROSS_30 set to True
+[I 260111 17:41:08 app:1734] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 17:41:08 app:1780] Fetching from API: NSE_INDEX|Nifty 50, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 17:41:08 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 17:41:08 app:1784] Fetched 715 candles from API
+[I 260111 17:41:10 app:2306] Update strategy request: {'strategy': 'RSI_CROSS_70', 'enabled': True}
+[I 260111 17:41:10 app:2325] Strategy RSI_CROSS_70 set to True
+[I 260111 17:41:10 app:1734] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 17:41:10 app:1780] Fetching from API: NSE_INDEX|Nifty 50, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 17:41:10 app:904] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 17:41:10 app:1784] Fetched 715 candles from API
+[I 260111 17:42:28 app:2257] Search 'ni' returned 50 results
+[I 260111 17:42:28 app:2257] Search 'nif' returned 50 results
+[I 260111 17:42:28 app:2257] Search 'nift' returned 50 results
+[I 260111 17:42:28 app:2257] Search 'nifty' returned 50 results
+[I 260111 17:42:29 app:2257] Search 'nift' returned 50 results
+[I 260111 17:42:30 app:2257] Search 'nif' returned 50 results
+[I 260111 17:42:30 app:2257] Search 'ni' returned 50 results
+[I 260111 17:42:45 app:1734] Fetching candles for NSE_INDEX|Nifty 50, interval=month
+[I 260111 17:42:45 app:1776] Using 313 cached candles
+[I 260111 17:42:52 app:2257] Search 'ni' returned 50 results
+[I 260111 17:42:52 app:2257] Search 'nif' returned 50 results
+[I 260111 17:42:52 app:2257] Search 'nift' returned 50 results
+[I 260111 17:42:52 app:2257] Search 'nifty' returned 50 results
+[I 260111 17:42:53 app:2257] Search 'nifty ' returned 50 results
+[I 260111 17:42:54 app:2257] Search 'nifty 2' returned 50 results
+[I 260111 17:42:55 app:2257] Search 'nifty 27' returned 50 results
+[I 260111 17:42:55 app:2257] Search 'nifty 270' returned 50 results
+[I 260111 17:42:55 app:2257] Search 'nifty 2700' returned 42 results
+[I 260111 17:42:56 app:2257] Search 'nifty 27000' returned 42 results
+[I 260111 17:42:56 app:2257] Search 'nifty 27000 ' returned 42 results
+[I 260111 17:42:57 app:2257] Search 'nifty 27000 C' returned 21 results
+[I 260111 17:42:57 app:2257] Search 'nifty 27000 CE' returned 21 results
+[I 260111 17:42:58 app:2257] Search 'nifty 27000 CE ' returned 21 results
+[I 260111 17:42:59 app:2257] Search 'nifty 27000 CE J' returned 0 results
+[I 260111 17:42:59 app:2257] Search 'nifty 27000 CE JA' returned 0 results
+[I 260111 17:42:59 app:2257] Search 'nifty 27000 CE JAN' returned 0 results
+[I 260111 17:43:00 app:2257] Search 'nifty 27000 CE JA' returned 0 results
+[I 260111 17:43:00 app:2257] Search 'nifty 27000 CE J' returned 0 results
+[I 260111 17:43:00 app:2257] Search 'nifty 27000 CE ' returned 21 results
+[I 260111 17:43:05 app:2257] Search 'nifty 27000 CE \' returned 0 results
+[I 260111 17:43:05 app:2257] Search 'nifty 27000 CE ' returned 21 results
+[I 260111 17:43:05 app:2257] Search 'nifty 27000 CE' returned 21 results
+[I 260111 17:43:05 app:2257] Search 'nifty 27000 C' returned 21 results
+[I 260111 17:43:06 app:2257] Search 'nifty 27000 ' returned 42 results
+[I 260111 17:43:07 app:2257] Search 'nifty 27000 j' returned 0 results
+[I 260111 17:43:07 app:2257] Search 'nifty 27000 ja' returned 0 results
+[I 260111 17:43:07 app:2257] Search 'nifty 27000 jan' returned 0 results
+[I 260111 17:43:07 app:2257] Search 'nifty 27000 ja' returned 0 results
+[I 260111 17:43:07 app:2257] Search 'nifty 27000 j' returned 0 results
+[I 260111 17:43:08 app:2257] Search 'nifty 27000 ' returned 42 results
+[I 260111 17:43:09 app:2257] Search 'nifty 27000 J' returned 0 results
+[I 260111 17:43:09 app:2257] Search 'nifty 27000 JA' returned 0 results
+[I 260111 17:43:10 app:2257] Search 'nifty 27000 J' returned 0 results
+[I 260111 17:43:10 app:2257] Search 'nifty 27000 ' returned 42 results
+[I 260111 17:43:10 app:2257] Search 'nifty 27000 C' returned 21 results
+[I 260111 17:43:11 app:2257] Search 'nifty 27000 CE' returned 21 results
+[I 260111 17:43:24 app:1734] Fetching candles for NSE_FO|50973, interval=month
+[I 260111 17:43:24 app:1780] Fetching from API: NSE_FO|50973, interval=month, from=2021-01-12, to=2026-01-11
+[I 260111 17:43:24 app:904] V3 API: NSE_FO|50973, unit=months, interval=1, to=2026-01-11, from=2021-01-12
+[I 260111 17:43:24 app:1784] Fetched 18 candles from API
+[I 260111 17:43:28 app:1734] Fetching candles for NSE_FO|50973, interval=day
+[I 260111 17:43:28 app:1780] Fetching from API: NSE_FO|50973, interval=day, from=2024-01-12, to=2026-01-11
+[I 260111 17:43:28 app:904] V3 API: NSE_FO|50973, unit=days, interval=1, to=2026-01-11, from=2024-01-12
+[I 260111 17:43:28 app:1784] Fetched 294 candles from API
+[I 260111 17:43:38 app:307] Database initialized
+[I 260111 17:43:38 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 17:43:38 app:134] Using cached access token
+[I 260111 17:43:38 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:43:38 app:2427] Starting server on port 8080...
+[I 260111 17:43:39 app:2327] Update strategy request: {'strategy': 'RSI_CROSS_70', 'enabled': False}
+[I 260111 17:43:39 app:2346] Strategy RSI_CROSS_70 set to False
+[I 260111 17:43:39 app:1755] Fetching candles for NSE_FO|50973, interval=day
+[I 260111 17:43:39 app:1797] Using 294 cached candles
+[I 260111 17:43:40 app:2327] Update strategy request: {'strategy': 'RSI_CROSS_30', 'enabled': False}
+[I 260111 17:43:40 app:2346] Strategy RSI_CROSS_30 set to False
+[I 260111 17:43:40 app:1755] Fetching candles for NSE_FO|50973, interval=day
+[I 260111 17:43:40 app:1797] Using 294 cached candles
+[I 260111 17:43:41 app:2327] Update strategy request: {'strategy': 'RANGE_BREAKOUT', 'enabled': True}
+[I 260111 17:43:41 app:2346] Strategy RANGE_BREAKOUT set to True
+[I 260111 17:43:41 app:1755] Fetching candles for NSE_FO|50973, interval=day
+[I 260111 17:43:41 app:1797] Using 294 cached candles
+[I 260111 17:43:46 app:1755] Fetching candles for NSE_FO|50973, interval=30minute
+[I 260111 17:43:46 app:1801] Fetching from API: NSE_FO|50973, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 17:43:46 app:904] V3 API: NSE_FO|50973, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 17:43:46 app:1805] Fetched 715 candles from API
+[I 260111 17:43:48 app:1755] Fetching candles for NSE_FO|50973, interval=1hour
+[I 260111 17:43:48 app:1801] Fetching from API: NSE_FO|50973, interval=1hour, from=2025-10-23, to=2026-01-11
+[I 260111 17:43:48 app:904] V3 API: NSE_FO|50973, unit=hours, interval=1, to=2026-01-11, from=2025-10-23
+[I 260111 17:43:48 app:1805] Fetched 385 candles from API
+[I 260111 17:44:52 app:2278] Search 'ni' returned 50 results
+[I 260111 17:44:52 app:2278] Search 'nif' returned 50 results
+[I 260111 17:44:52 app:2278] Search 'nift' returned 50 results
+[I 260111 17:44:52 app:2278] Search 'nifty' returned 50 results
+[I 260111 17:44:52 app:2278] Search 'nifty ' returned 50 results
+[I 260111 17:44:54 app:2278] Search 'nifty 2' returned 50 results
+[I 260111 17:44:55 app:2278] Search 'nifty 26' returned 50 results
+[I 260111 17:44:55 app:2278] Search 'nifty 260' returned 45 results
+[I 260111 17:44:55 app:2278] Search 'nifty 2600' returned 31 results
+[I 260111 17:44:56 app:2278] Search 'nifty 26000' returned 31 results
+[I 260111 17:44:56 app:2278] Search 'nifty 26000 ' returned 31 results
+[I 260111 17:44:57 app:2278] Search 'nifty 26000 C' returned 14 results
+[I 260111 17:44:58 app:2278] Search 'nifty 26000 CE' returned 14 results
+[I 260111 17:45:08 app:1755] Fetching candles for NSE_FO|55045, interval=1hour
+[I 260111 17:45:08 app:1801] Fetching from API: NSE_FO|55045, interval=1hour, from=2025-10-23, to=2026-01-11
+[I 260111 17:45:08 app:904] V3 API: NSE_FO|55045, unit=hours, interval=1, to=2026-01-11, from=2025-10-23
+[I 260111 17:45:08 app:1805] Fetched 3 candles from API
+[I 260111 17:46:01 app:2278] Search 'ni' returned 50 results
+[I 260111 17:46:02 app:2278] Search 'nif' returned 50 results
+[I 260111 17:46:02 app:2278] Search 'nift' returned 50 results
+[I 260111 17:46:02 app:2278] Search 'nifty' returned 50 results
+[I 260111 17:46:02 app:2278] Search 'nifty ' returned 50 results
+[I 260111 17:46:06 app:2278] Search 'nifty 2' returned 50 results
+[I 260111 17:46:08 app:2278] Search 'nifty 26' returned 50 results
+[I 260111 17:46:08 app:2278] Search 'nifty 260' returned 45 results
+[I 260111 17:46:08 app:2278] Search 'nifty 2600' returned 31 results
+[I 260111 17:46:08 app:2278] Search 'nifty 26000' returned 31 results
+[I 260111 17:46:09 app:2278] Search 'nifty 26000 ' returned 31 results
+[I 260111 17:46:10 app:2278] Search 'nifty 26000 C' returned 14 results
+[I 260111 17:46:10 app:2278] Search 'nifty 26000 CE' returned 14 results
+[I 260111 17:46:20 app:1755] Fetching candles for NSE_FO|58801, interval=1hour
+[I 260111 17:46:20 app:1801] Fetching from API: NSE_FO|58801, interval=1hour, from=2025-10-23, to=2026-01-11
+[I 260111 17:46:20 app:904] V3 API: NSE_FO|58801, unit=hours, interval=1, to=2026-01-11, from=2025-10-23
+[I 260111 17:46:20 app:1805] Fetched 357 candles from API
+[I 260111 17:46:37 app:307] Database initialized
+[I 260111 17:46:37 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 17:46:37 app:134] Using cached access token
+[I 260111 17:46:37 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:46:37 app:2427] Starting server on port 8080...
+[I 260111 17:46:40 app:1755] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:46:40 app:1797] Using 500 cached candles
+[I 260111 17:46:44 app:2278] Search 'Ni' returned 50 results
+[I 260111 17:46:44 app:2278] Search 'Nif' returned 50 results
+[I 260111 17:46:45 app:2278] Search 'Nift' returned 50 results
+[I 260111 17:46:45 app:2278] Search 'Nifty' returned 50 results
+[I 260111 17:46:45 app:2278] Search 'Nifty ' returned 50 results
+[I 260111 17:46:47 app:2278] Search 'Nifty 2' returned 50 results
+[I 260111 17:46:47 app:2278] Search 'Nifty 26' returned 50 results
+[I 260111 17:46:47 app:2278] Search 'Nifty 260' returned 45 results
+[I 260111 17:46:48 app:2278] Search 'Nifty 2600' returned 31 results
+[I 260111 17:46:48 app:2278] Search 'Nifty 26000' returned 31 results
+[I 260111 17:46:48 app:2278] Search 'Nifty 26000 ' returned 31 results
+[I 260111 17:46:50 app:2278] Search 'Nifty 26000 C' returned 14 results
+[I 260111 17:46:50 app:307] Database initialized
+[I 260111 17:46:51 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 17:46:51 app:134] Using cached access token
+[I 260111 17:46:51 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:46:51 app:2427] Starting server on port 8080...
+[I 260111 17:47:00 app:1755] Fetching candles for NSE_FO|58801, interval=day
+[I 260111 17:47:00 app:1801] Fetching from API: NSE_FO|58801, interval=day, from=2024-01-12, to=2026-01-11
+[I 260111 17:47:00 app:904] V3 API: NSE_FO|58801, unit=days, interval=1, to=2026-01-11, from=2024-01-12
+[I 260111 17:47:00 app:1805] Fetched 51 candles from API
+[I 260111 17:47:03 app:1755] Fetching candles for NSE_FO|58801, interval=1hour
+[I 260111 17:47:03 app:1797] Using 357 cached candles
+[I 260111 17:50:53 app:307] Database initialized
+[I 260111 17:50:53 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 17:50:53 app:134] Using cached access token
+[I 260111 17:50:54 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:50:54 app:2427] Starting server on port 8080...
+[I 260111 17:50:54 app:307] Database initialized
+[I 260111 17:50:54 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 17:50:54 app:134] Using cached access token
+[I 260111 17:50:55 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:50:55 app:2427] Starting server on port 8080...
+[I 260111 17:50:57 app:1755] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:50:57 app:1797] Using 500 cached candles
+[I 260111 17:51:01 app:2278] Search 'ni' returned 50 results
+[I 260111 17:51:02 app:2278] Search 'nif' returned 50 results
+[I 260111 17:51:02 app:2278] Search 'nift' returned 50 results
+[I 260111 17:51:02 app:2278] Search 'nifty' returned 50 results
+[I 260111 17:51:02 app:2278] Search 'nifty ' returned 50 results
+[I 260111 17:51:05 app:2278] Search 'nifty 2' returned 50 results
+[I 260111 17:51:06 app:2278] Search 'nifty 26' returned 50 results
+[I 260111 17:51:06 app:2278] Search 'nifty 260' returned 45 results
+[I 260111 17:51:06 app:2278] Search 'nifty 2600' returned 31 results
+[I 260111 17:51:06 app:2278] Search 'nifty 26000' returned 31 results
+[I 260111 17:51:07 app:2278] Search 'nifty 26000 ' returned 31 results
+[I 260111 17:51:08 app:2278] Search 'nifty 26000 C' returned 14 results
+[I 260111 17:51:08 app:2278] Search 'nifty 26000 CE' returned 14 results
+[I 260111 17:51:08 app:2278] Search 'nifty 26000 CE ' returned 14 results
+[I 260111 17:51:12 app:2278] Search 'nifty 26000 CE 2' returned 8 results
+[I 260111 17:51:12 app:2278] Search 'nifty 26000 CE 27' returned 2 results
+[I 260111 17:51:13 app:1755] Fetching candles for NSE_FO|58801, interval=day
+[I 260111 17:51:13 app:1801] Fetching from API: NSE_FO|58801, interval=day, from=2024-01-12, to=2026-01-11
+[I 260111 17:51:13 app:904] V3 API: NSE_FO|58801, unit=days, interval=1, to=2026-01-11, from=2024-01-12
+[I 260111 17:51:13 app:1805] Fetched 51 candles from API
+[I 260111 17:51:36 app:1755] Fetching candles for NSE_FO|58801, interval=1hour
+[I 260111 17:51:36 app:1797] Using 357 cached candles
+[I 260111 17:54:36 app:307] Database initialized
+[I 260111 17:54:36 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 17:54:36 app:134] Using cached access token
+[I 260111 17:54:36 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:54:36 app:2427] Starting server on port 8080...
+[I 260111 17:54:37 app:307] Database initialized
+[I 260111 17:54:37 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 17:54:37 app:134] Using cached access token
+[I 260111 17:54:38 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:54:38 app:2427] Starting server on port 8080...
+[I 260111 17:54:40 app:1755] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 17:54:40 app:1797] Using 500 cached candles
+[I 260111 17:58:36 app:307] Database initialized
+[I 260111 17:58:37 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 17:58:37 app:134] Using cached access token
+[I 260111 17:58:37 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:58:37 app:2427] Starting server on port 8080...
+[I 260111 17:58:37 app:307] Database initialized
+[I 260111 17:58:38 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 17:58:38 app:134] Using cached access token
+[I 260111 17:58:38 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 17:58:38 app:2427] Starting server on port 8080...
+[I 260111 18:05:50 app:307] Database initialized
+[I 260111 18:05:50 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 18:05:50 app:134] Using cached access token
+[I 260111 18:05:50 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:05:50 app:2427] Starting server on port 8080...
+[I 260111 18:05:51 app:307] Database initialized
+[I 260111 18:05:51 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 18:05:51 app:134] Using cached access token
+[I 260111 18:05:51 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:05:51 app:2427] Starting server on port 8080...
+[I 260111 18:07:44 app:307] Database initialized
+[I 260111 18:07:44 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 18:07:44 app:134] Using cached access token
+[I 260111 18:07:44 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:07:44 app:2427] Starting server on port 8080...
+[I 260111 18:07:45 app:307] Database initialized
+[I 260111 18:07:45 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 18:07:45 app:134] Using cached access token
+[I 260111 18:07:45 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:07:45 app:2427] Starting server on port 8080...
+[I 260111 18:08:55 app:1755] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:08:55 app:1797] Using 500 cached candles
+[I 260111 18:09:42 app:307] Database initialized
+[I 260111 18:09:42 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 18:09:42 app:134] Using cached access token
+[I 260111 18:09:42 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:09:42 app:2427] Starting server on port 8080...
+[I 260111 18:09:43 app:307] Database initialized
+[I 260111 18:09:43 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 18:09:43 app:134] Using cached access token
+[I 260111 18:09:43 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:09:43 app:2427] Starting server on port 8080...
+[I 260111 18:09:44 app:1755] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:09:44 app:1797] Using 500 cached candles
+[I 260111 18:10:00 app:2278] Search 'Ni' returned 50 results
+[I 260111 18:10:00 app:2278] Search 'Nif' returned 50 results
+[I 260111 18:10:00 app:2278] Search 'Nift' returned 50 results
+[I 260111 18:10:00 app:2278] Search 'Nifty' returned 50 results
+[I 260111 18:10:01 app:2278] Search 'Nifty ' returned 50 results
+[I 260111 18:10:04 app:2278] Search 'Nifty 2' returned 50 results
+[I 260111 18:10:05 app:2278] Search 'Nifty 26' returned 50 results
+[I 260111 18:10:06 app:2278] Search 'Nifty 260' returned 45 results
+[I 260111 18:10:06 app:2278] Search 'Nifty 2600' returned 31 results
+[I 260111 18:10:06 app:2278] Search 'Nifty 26000' returned 31 results
+[I 260111 18:10:07 app:2278] Search 'Nifty 26000 ' returned 31 results
+[I 260111 18:10:07 app:2278] Search 'Nifty 26000 C' returned 14 results
+[I 260111 18:10:08 app:2278] Search 'Nifty 26000 CE' returned 14 results
+[I 260111 18:10:08 app:2278] Search 'Nifty 26000 CE ' returned 14 results
+[I 260111 18:10:10 app:2278] Search 'Nifty 26000 CE 2' returned 8 results
+[I 260111 18:10:10 app:2278] Search 'Nifty 26000 CE 27' returned 2 results
+[I 260111 18:10:12 app:1755] Fetching candles for NSE_FO|58801, interval=day
+[I 260111 18:10:12 app:1801] Fetching from API: NSE_FO|58801, interval=day, from=2024-01-12, to=2026-01-11
+[I 260111 18:10:12 app:904] V3 API: NSE_FO|58801, unit=days, interval=1, to=2026-01-11, from=2024-01-12
+[I 260111 18:10:12 app:1805] Fetched 51 candles from API
+[I 260111 18:10:15 app:1755] Fetching candles for NSE_FO|58801, interval=1hour
+[I 260111 18:10:15 app:1797] Using 357 cached candles
+[I 260111 18:10:22 app:1755] Fetching candles for NSE_FO|58801, interval=30minute
+[I 260111 18:10:22 app:1801] Fetching from API: NSE_FO|58801, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 18:10:22 app:904] V3 API: NSE_FO|58801, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 18:10:22 app:1805] Fetched 663 candles from API
+[I 260111 18:10:42 app:1755] Fetching candles for NSE_FO|58801, interval=15minute
+[I 260111 18:10:42 app:1801] Fetching from API: NSE_FO|58801, interval=15minute, from=2025-12-17, to=2026-01-11
+[I 260111 18:10:42 app:904] V3 API: NSE_FO|58801, unit=minutes, interval=15, to=2026-01-11, from=2025-12-17
+[I 260111 18:10:42 app:1805] Fetched 425 candles from API
+[I 260111 18:12:59 app:307] Database initialized
+[I 260111 18:13:00 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 18:13:00 app:134] Using cached access token
+[I 260111 18:13:00 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:13:00 app:2427] Starting server on port 8080...
+[I 260111 18:13:00 app:307] Database initialized
+[I 260111 18:13:01 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 18:13:01 app:134] Using cached access token
+[I 260111 18:13:01 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:13:01 app:2427] Starting server on port 8080...
+[I 260111 18:14:34 app:1755] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:14:34 app:1797] Using 500 cached candles
+[I 260111 18:14:57 app:307] Database initialized
+[I 260111 18:14:58 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 18:14:58 app:134] Using cached access token
+[I 260111 18:14:58 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:14:58 app:2427] Starting server on port 8080...
+[I 260111 18:14:58 app:307] Database initialized
+[I 260111 18:14:59 app:2156] Loaded 152689 instruments from shares.json
+[I 260111 18:14:59 app:134] Using cached access token
+[I 260111 18:14:59 app:500] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:14:59 app:2427] Starting server on port 8080...
+[I 260111 18:15:23 app:328] Database initialized
+[I 260111 18:15:24 app:2177] Loaded 152689 instruments from shares.json
+[I 260111 18:15:24 app:134] Using cached access token
+[I 260111 18:15:24 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:15:24 app:2448] Starting server on port 8080...
+[I 260111 18:15:29 app:328] Database initialized
+[I 260111 18:15:29 app:2177] Loaded 152689 instruments from shares.json
+[I 260111 18:15:29 app:134] Using cached access token
+[I 260111 18:15:30 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:15:30 app:2448] Starting server on port 8080...
+[I 260111 18:15:43 app:328] Database initialized
+[I 260111 18:15:44 app:2177] Loaded 152689 instruments from shares.json
+[I 260111 18:15:44 app:134] Using cached access token
+[I 260111 18:15:44 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:15:45 app:197] Telegram sent to 745831096
+[I 260111 18:15:45 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:15:45 app:2451] Starting server on port 8080...
+[I 260111 18:15:54 app:328] Database initialized
+[I 260111 18:15:55 app:2177] Loaded 152689 instruments from shares.json
+[I 260111 18:15:55 app:134] Using cached access token
+[I 260111 18:15:55 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:15:56 app:197] Telegram sent to 745831096
+[I 260111 18:15:56 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:15:56 app:2451] Starting server on port 8080...
+[I 260111 18:16:01 app:328] Database initialized
+[I 260111 18:16:01 app:2177] Loaded 152689 instruments from shares.json
+[I 260111 18:16:01 app:134] Using cached access token
+[I 260111 18:16:01 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:16:02 app:197] Telegram sent to 745831096
+[I 260111 18:16:02 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:16:02 app:2451] Starting server on port 8080...
+[I 260111 18:16:03 app:328] Database initialized
+[I 260111 18:16:03 app:2177] Loaded 152689 instruments from shares.json
+[I 260111 18:16:03 app:134] Using cached access token
+[I 260111 18:16:03 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:16:04 app:197] Telegram sent to 745831096
+[I 260111 18:16:04 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:16:04 app:2451] Starting server on port 8080...
+[I 260111 18:16:05 app:1776] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:16:05 app:1818] Using 500 cached candles
+[I 260111 18:19:49 app:2299] Search 'S' returned 50 results
+[I 260111 18:19:49 app:2299] Search 'SB' returned 50 results
+[I 260111 18:19:49 app:2299] Search 'SBI' returned 50 results
+[I 260111 18:19:50 app:2299] Search 'SBIN' returned 50 results
+[I 260111 18:19:52 app:2299] Search 'SBIN' returned 2 results
+[I 260111 18:19:55 app:1776] Fetching candles for NSE_EQ|INE062A01020, interval=day
+[I 260111 18:19:55 app:1818] Using 500 cached candles
+[I 260111 18:24:31 app:1776] Fetching candles for NSE_EQ|INE062A01020, interval=day
+[I 260111 18:24:31 app:1818] Using 500 cached candles
+[E 260111 18:24:34 app:825] Get GTT orders error: (400)
+    Reason: Bad Request
+    HTTP response headers: HTTPHeaderDict({'Date': 'Sun, 11 Jan 2026 12:54:34 GMT', 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'CF-RAY': '9bc49040c9563c0d-BLR', 'reqid': '631a5eea-3563-4749-bbdd-04d1c3526ad3', 'vary': 'Origin, Access-Control-Request-Method, Access-Control-Request-Headers', 'message': 'request failed', 'requestid': 'a072dd9c-a9b6-40af-9445-348616089461', 'x-content-type-options': 'nosniff', 'x-xss-protection': '0', 'Cache-Control': 'no-cache, no-store, max-age=0, must-revalidate', 'pragma': 'no-cache', 'expires': '0', 'strict-transport-security': 'max-age=0; includeSubDomains', 'x-frame-options': 'DENY', 'cf-cache-status': 'DYNAMIC', 'Set-Cookie': '__cf_bm=a5WfFFUaQu.f0.slNxwHhlsDAmL2R7RkWdMcIirQhs0-1768136074-1.0.1.1-95wKQWdH8gV59uwiYTTRT4k5cHvzTuw5v1x6uxPcp63.V4UYf7PxEcf3WicrQGMO; path=/; expires=Sun, 11-Jan-26 13:24:34 GMT; domain=.upstox.com; HttpOnly; Secure; SameSite=None, _cfuvid=ww7YihrzVSmU1comS_i1Fur_22_WxatDVa4m9VgNDOg-1768136074412-0.0.1.1-604800000; path=/; domain=.upstox.com; HttpOnly; Secure; SameSite=None', 'Server': 'cloudflare', 'alt-svc': 'h3=":443"; ma=86400'})
+    HTTP response body: b'{"status":"error","errors":[{"errorCode":"UDAPI1135","message":"GTT order ID must start with \'GTT-\'","propertyPath":"getGttOrderDetails.gttOrderId","invalidValue":"None","error_code":"UDAPI1135","property_path":"getGttOrderDetails.gttOrderId","invalid_value":"None"}]}'
+    
+[I 260111 18:24:48 app:1776] Fetching candles for NSE_EQ|INE419U01012, interval=day
+[I 260111 18:24:48 app:1822] Fetching from API: NSE_EQ|INE419U01012, interval=day, from=2024-01-12, to=2026-01-11
+[I 260111 18:24:48 app:925] V3 API: NSE_EQ|INE419U01012, unit=days, interval=1, to=2026-01-11, from=2024-01-12
+[I 260111 18:24:48 app:1826] Fetched 496 candles from API
+[I 260111 18:26:22 app:328] Database initialized
+[I 260111 18:26:23 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:26:24 app:197] Telegram sent to 745831096
+[I 260111 18:26:24 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:26:24 app:2481] Starting server on port 8080...
+[I 260111 18:26:31 app:328] Database initialized
+[I 260111 18:26:31 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:26:32 app:197] Telegram sent to 745831096
+[I 260111 18:26:32 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:26:32 app:2481] Starting server on port 8080...
+[I 260111 18:26:35 app:328] Database initialized
+[I 260111 18:26:35 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:26:36 app:197] Telegram sent to 745831096
+[I 260111 18:26:36 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:26:36 app:2481] Starting server on port 8080...
+[I 260111 18:26:52 app:328] Database initialized
+[I 260111 18:26:53 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:26:54 app:197] Telegram sent to 745831096
+[I 260111 18:26:54 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:26:54 app:2481] Starting server on port 8080...
+[I 260111 18:26:54 app:328] Database initialized
+[I 260111 18:26:55 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:26:56 app:197] Telegram sent to 745831096
+[I 260111 18:26:56 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:26:56 app:2481] Starting server on port 8080...
+[I 260111 18:27:28 app:328] Database initialized
+[I 260111 18:27:29 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:27:30 app:197] Telegram sent to 745831096
+[I 260111 18:27:30 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:27:30 app:2481] Starting server on port 8080...
+[I 260111 18:27:30 app:328] Database initialized
+[I 260111 18:27:31 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:27:32 app:197] Telegram sent to 745831096
+[I 260111 18:27:32 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:27:32 app:2481] Starting server on port 8080...
+[I 260111 18:28:14 app:328] Database initialized
+[I 260111 18:28:14 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:28:15 app:197] Telegram sent to 745831096
+[I 260111 18:28:15 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:28:15 app:2481] Starting server on port 8080...
+[I 260111 18:28:21 app:328] Database initialized
+[I 260111 18:28:22 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:28:22 app:197] Telegram sent to 745831096
+[I 260111 18:28:22 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:28:22 app:2481] Starting server on port 8080...
+[I 260111 18:29:04 app:328] Database initialized
+[I 260111 18:29:04 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:29:10 app:328] Database initialized
+[I 260111 18:29:11 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:29:12 app:197] Telegram sent to 745831096
+[I 260111 18:29:12 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:29:12 app:2481] Starting server on port 8080...
+[I 260111 18:29:12 app:328] Database initialized
+[I 260111 18:29:13 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:29:13 app:197] Telegram sent to 745831096
+[I 260111 18:29:13 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:29:13 app:2481] Starting server on port 8080...
+[I 260111 18:30:08 app:328] Database initialized
+[I 260111 18:30:09 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:30:10 app:197] Telegram sent to 745831096
+[I 260111 18:30:10 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:30:10 app:2481] Starting server on port 8080...
+[I 260111 18:30:37 app:328] Database initialized
+[I 260111 18:30:38 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:30:38 app:2518] 🔐 OAuth callback server running on port 5000
+[I 260111 18:30:49 app:197] Telegram sent to 745831096
+[I 260111 18:30:49 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:30:49 app:2537] Starting main server on port 8080...
+[I 260111 18:31:11 app:328] Database initialized
+[I 260111 18:31:12 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:31:12 app:2518] 🔐 OAuth callback server running on port 5000
+[I 260111 18:31:13 app:197] Telegram sent to 745831096
+[I 260111 18:31:13 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:31:13 app:2537] Starting main server on port 8080...
+[I 260111 18:31:28 app:328] Database initialized
+[I 260111 18:31:28 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:31:28 app:2518] 🔐 OAuth callback server running on port 5000
+[I 260111 18:31:30 app:197] Telegram sent to 745831096
+[I 260111 18:31:30 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:31:30 app:2537] Starting main server on port 8080...
+[I 260111 18:31:41 app:328] Database initialized
+[I 260111 18:31:45 app:328] Database initialized
+[I 260111 18:31:46 app:2207] Loaded 152689 instruments from shares.json
+[I 260111 18:31:46 app:2518] 🔐 OAuth callback server running on port 5000
+[I 260111 18:31:47 app:197] Telegram sent to 745831096
+[I 260111 18:31:47 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:31:47 app:2537] Starting main server on port 8080...
+[I 260111 18:31:47 app:328] Database initialized
+[I 260111 18:31:48 app:2207] Loaded 152689 instruments from shares.json
+[E 260111 18:31:48 app:2521] Auth server error: [Errno 48] Address already in use
+[I 260111 18:31:48 app:197] Telegram sent to 745831096
+[I 260111 18:31:48 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:31:48 app:2537] Starting main server on port 8080...
+[I 260111 18:32:17 app:119] Access token saved
+[I 260111 18:32:17 app:489] Authentication successful!
+[D 260111 18:32:17 app:2514] Auth server: GET /callback?code=giTFGu HTTP/1.1
+[I 260111 18:32:17 app:2501] ✅ OAuth callback successful, redirecting to main app
+[I 260111 18:32:19 app:134] Using cached access token
+[I 260111 18:32:19 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:32:19 app:1806] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:32:19 app:1848] Using 500 cached candles
+[I 260111 18:33:06 app:119] Access token saved
+[I 260111 18:33:06 app:489] Authentication successful!
+[D 260111 18:33:06 app:2514] Auth server: GET /callback?code=P4bWlD HTTP/1.1
+[I 260111 18:33:06 app:2501] ✅ OAuth callback successful, redirecting to main app
+[I 260111 18:33:16 app:134] Using cached access token
+[I 260111 18:33:16 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:33:17 app:1806] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:33:17 app:1848] Using 500 cached candles
+[I 260111 18:34:30 app:328] Database initialized
+[I 260111 18:34:31 app:2219] Loaded 152689 instruments from shares.json
+[E 260111 18:34:31 app:2533] Auth server error: [Errno 48] Address already in use
+[I 260111 18:34:31 app:134] Using cached access token
+[I 260111 18:34:31 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:34:32 app:197] Telegram sent to 745831096
+[I 260111 18:34:32 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:34:32 app:2549] Starting main server on port 8080...
+[I 260111 18:34:40 app:328] Database initialized
+[I 260111 18:34:41 app:2219] Loaded 152689 instruments from shares.json
+[E 260111 18:34:41 app:2533] Auth server error: [Errno 48] Address already in use
+[I 260111 18:34:41 app:134] Using cached access token
+[I 260111 18:34:41 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:34:42 app:197] Telegram sent to 745831096
+[I 260111 18:34:42 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:34:42 app:2549] Starting main server on port 8080...
+[I 260111 18:34:44 app:328] Database initialized
+[I 260111 18:34:44 app:2219] Loaded 152689 instruments from shares.json
+[E 260111 18:34:44 app:2533] Auth server error: [Errno 48] Address already in use
+[I 260111 18:34:44 app:134] Using cached access token
+[I 260111 18:34:44 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:34:45 app:197] Telegram sent to 745831096
+[I 260111 18:34:45 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:34:45 app:2549] Starting main server on port 8080...
+[I 260111 18:34:49 app:328] Database initialized
+[I 260111 18:34:49 app:2219] Loaded 152689 instruments from shares.json
+[I 260111 18:34:49 app:134] Using cached access token
+[I 260111 18:34:49 app:2530] 🔐 OAuth callback server running on port 5000
+[I 260111 18:34:49 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:34:50 app:197] Telegram sent to 745831096
+[I 260111 18:34:50 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:34:50 app:2549] Starting main server on port 8080...
+[I 260111 18:34:51 app:328] Database initialized
+[I 260111 18:34:51 app:2219] Loaded 152689 instruments from shares.json
+[E 260111 18:34:51 app:2533] Auth server error: [Errno 48] Address already in use
+[I 260111 18:34:51 app:134] Using cached access token
+[I 260111 18:34:52 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:35:02 app:197] Telegram sent to 745831096
+[I 260111 18:35:02 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:35:02 app:2549] Starting main server on port 8080...
+[I 260111 18:35:11 app:1818] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:35:11 app:1860] Using 500 cached candles
+[I 260111 18:35:24 app:119] Access token saved
+[I 260111 18:35:24 app:489] Authentication successful!
+[D 260111 18:35:24 app:2526] Auth server: GET /callback?code=dQVctC HTTP/1.1
+[I 260111 18:35:24 app:2513] ✅ OAuth callback successful, redirecting to main app
+[I 260111 18:35:24 app:134] Using cached access token
+[I 260111 18:35:24 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:35:24 app:1580] Loaded auth from cached token file
+[I 260111 18:35:24 app:1818] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:35:24 app:1860] Using 500 cached candles
+[I 260111 18:36:39 app:2341] Search 'co' returned 50 results
+[I 260111 18:36:39 app:2341] Search 'coa' returned 50 results
+[I 260111 18:36:39 app:2341] Search 'coal' returned 50 results
+[I 260111 18:36:41 app:2341] Search 'coal ' returned 50 results
+[I 260111 18:36:42 app:2341] Search 'coal i' returned 50 results
+[I 260111 18:36:42 app:2341] Search 'coal in' returned 50 results
+[I 260111 18:36:42 app:2341] Search 'coal ins' returned 0 results
+[I 260111 18:36:43 app:2341] Search 'coal in' returned 50 results
+[I 260111 18:36:43 app:2341] Search 'coal i' returned 50 results
+[I 260111 18:36:44 app:2341] Search 'coal ' returned 50 results
+[I 260111 18:36:44 app:2341] Search 'coal' returned 50 results
+[I 260111 18:36:44 app:2341] Search 'coa' returned 50 results
+[I 260111 18:36:44 app:2341] Search 'co' returned 50 results
+[I 260111 18:36:45 app:2341] Search 'co' returned 50 results
+[I 260111 18:36:46 app:2341] Search 'coa' returned 50 results
+[I 260111 18:36:46 app:2341] Search 'coal' returned 50 results
+[I 260111 18:36:46 app:2341] Search 'coal ' returned 50 results
+[I 260111 18:36:47 app:2341] Search 'coal i' returned 50 results
+[I 260111 18:36:47 app:2341] Search 'coal in' returned 50 results
+[I 260111 18:36:47 app:2341] Search 'coal ind' returned 50 results
+[I 260111 18:36:48 app:2341] Search 'coal indi' returned 50 results
+[I 260111 18:36:48 app:2341] Search 'coal india' returned 50 results
+[I 260111 18:38:04 app:2341] Search 'coal india ' returned 50 results
+[I 260111 18:38:06 app:2341] Search 'coal india e' returned 0 results
+[I 260111 18:38:06 app:2341] Search 'coal india eq' returned 0 results
+[I 260111 18:38:07 app:2341] Search 'coal india e' returned 0 results
+[I 260111 18:38:07 app:2341] Search 'coal india ' returned 50 results
+[I 260111 18:38:07 app:2341] Search 'coal india' returned 50 results
+[I 260111 18:38:07 app:2341] Search 'coal indi' returned 50 results
+[I 260111 18:38:08 app:2341] Search 'coal ind' returned 50 results
+[I 260111 18:38:08 app:2341] Search 'coal in' returned 50 results
+[I 260111 18:38:08 app:2341] Search 'coal i' returned 50 results
+[I 260111 18:38:08 app:2341] Search 'coal ' returned 50 results
+[I 260111 18:38:08 app:2341] Search 'coal' returned 50 results
+[I 260111 18:38:09 app:2341] Search 'coali' returned 50 results
+[I 260111 18:38:09 app:2341] Search 'coalid' returned 0 results
+[I 260111 18:38:10 app:2341] Search 'coali' returned 50 results
+[I 260111 18:38:10 app:2341] Search 'coalii' returned 0 results
+[I 260111 18:38:10 app:2341] Search 'coaliin' returned 0 results
+[I 260111 18:38:11 app:2341] Search 'coalii' returned 0 results
+[I 260111 18:38:11 app:2341] Search 'coali' returned 50 results
+[I 260111 18:38:12 app:2341] Search 'coalin' returned 50 results
+[I 260111 18:38:12 app:2341] Search 'coalind' returned 50 results
+[I 260111 18:38:12 app:2341] Search 'coalindi' returned 50 results
+[I 260111 18:38:23 app:328] Database initialized
+[I 260111 18:38:24 app:2219] Loaded 152689 instruments from shares.json
+[E 260111 18:38:24 app:2533] Auth server error: [Errno 48] Address already in use
+[I 260111 18:38:24 app:134] Using cached access token
+[I 260111 18:38:24 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:38:35 app:197] Telegram sent to 745831096
+[I 260111 18:38:35 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:38:35 app:2549] Starting main server on port 8080...
+[I 260111 18:38:56 app:1818] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:38:56 app:1860] Using 500 cached candles
+[W 260111 18:39:14 app:1696] Order placement blocked - READ_ONLY_MODE is enabled
+[W 260111 18:39:25 app:1696] Order placement blocked - READ_ONLY_MODE is enabled
+[W 260111 18:39:37 app:1696] Order placement blocked - READ_ONLY_MODE is enabled
+[W 260111 18:39:44 app:1696] Order placement blocked - READ_ONLY_MODE is enabled
+[I 260111 18:47:12 app:2341] Search 'co' returned 50 results
+[I 260111 18:47:12 app:2341] Search 'coa' returned 50 results
+[I 260111 18:47:12 app:2341] Search 'coal' returned 50 results
+[I 260111 18:47:13 app:2341] Search 'coal=' returned 0 results
+[I 260111 18:47:13 app:2341] Search 'coal' returned 50 results
+[I 260111 18:47:14 app:2341] Search 'coa' returned 50 results
+[I 260111 18:47:14 app:2341] Search 'co' returned 50 results
+[I 260111 18:47:22 app:1818] Fetching candles for NSE_EQ|INE062A01020, interval=day
+[I 260111 18:47:22 app:1860] Using 500 cached candles
+[I 260111 18:47:26 app:2341] Search 'co' returned 50 results
+[I 260111 18:47:26 app:2341] Search 'coa' returned 50 results
+[I 260111 18:47:26 app:2341] Search 'coal' returned 50 results
+[I 260111 18:47:27 app:2341] Search 'coa' returned 50 results
+[I 260111 18:47:27 app:2341] Search 'co' returned 50 results
+[I 260111 18:47:35 app:2341] Search 'c' returned 50 results
+[I 260111 18:47:35 app:2341] Search 'co' returned 50 results
+[I 260111 18:47:35 app:2341] Search 'coa' returned 50 results
+[I 260111 18:47:35 app:2341] Search 'coal' returned 50 results
+[I 260111 18:47:37 app:2341] Search 'coal ' returned 50 results
+[I 260111 18:47:37 app:2341] Search 'coal i' returned 50 results
+[I 260111 18:47:37 app:2341] Search 'coal in' returned 50 results
+[I 260111 18:47:37 app:2341] Search 'coal ins' returned 0 results
+[I 260111 18:47:38 app:2341] Search 'coal in' returned 50 results
+[I 260111 18:47:38 app:2341] Search 'coal ind' returned 50 results
+[I 260111 18:47:39 app:2341] Search 'coal indi' returned 50 results
+[I 260111 18:47:39 app:2341] Search 'coal india' returned 50 results
+[I 260111 18:47:42 app:2341] Search 'coal india ' returned 50 results
+[I 260111 18:47:42 app:2341] Search 'coal india e' returned 0 results
+[I 260111 18:47:43 app:2341] Search 'coal india eq' returned 0 results
+[I 260111 18:47:43 app:2341] Search 'coal india e' returned 0 results
+[I 260111 18:47:43 app:2341] Search 'coal india ' returned 50 results
+[I 260111 18:47:47 app:2341] Search 'coal india ' returned 1 results
+[I 260111 18:47:50 app:1818] Fetching candles for NSE_EQ|INE522F01014, interval=day
+[I 260111 18:47:50 app:1864] Fetching from API: NSE_EQ|INE522F01014, interval=day, from=2024-01-12, to=2026-01-11
+[I 260111 18:47:50 app:925] V3 API: NSE_EQ|INE522F01014, unit=days, interval=1, to=2026-01-11, from=2024-01-12
+[I 260111 18:47:50 app:1868] Fetched 496 candles from API
+[I 260111 18:47:58 app:1818] Fetching candles for NSE_EQ|INE522F01014, interval=day
+[I 260111 18:47:58 app:1860] Using 496 cached candles
+[I 260111 18:48:37 app:328] Database initialized
+[I 260111 18:48:38 app:2219] Loaded 152689 instruments from shares.json
+[I 260111 18:48:38 app:134] Using cached access token
+[I 260111 18:48:38 app:2530] 🔐 OAuth callback server running on port 5000
+[I 260111 18:48:38 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:48:39 app:197] Telegram sent to 745831096
+[I 260111 18:48:39 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:48:39 app:2549] Starting main server on port 8080...
+[I 260111 18:48:40 app:328] Database initialized
+[I 260111 18:48:40 app:2219] Loaded 152689 instruments from shares.json
+[E 260111 18:48:40 app:2533] Auth server error: [Errno 48] Address already in use
+[I 260111 18:48:40 app:134] Using cached access token
+[I 260111 18:48:40 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:48:41 app:197] Telegram sent to 745831096
+[I 260111 18:48:41 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:48:41 app:2549] Starting main server on port 8080...
+[I 260111 18:48:42 app:1818] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:48:42 app:1860] Using 500 cached candles
+[I 260111 18:48:42 app:2433] Client connected: ehHlxSSFbkQ9GvZ_AAAB
+[I 260111 18:48:45 app:2438] Client disconnected: ehHlxSSFbkQ9GvZ_AAAB
+[I 260111 18:48:45 app:1818] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:48:45 app:1860] Using 500 cached candles
+[I 260111 18:48:45 app:2433] Client connected: iSbc6IELGqHcPKaKAAAD
+[I 260111 18:48:48 app:2438] Client disconnected: iSbc6IELGqHcPKaKAAAD
+[I 260111 18:48:49 app:1818] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:48:49 app:1860] Using 500 cached candles
+[I 260111 18:48:49 app:2433] Client connected: 2_RlyhWVTfcPw_wAAAAF
+[I 260111 18:48:53 app:2438] Client disconnected: 2_RlyhWVTfcPw_wAAAAF
+[I 260111 18:48:53 app:1818] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:48:53 app:1860] Using 500 cached candles
+[I 260111 18:48:53 app:2433] Client connected: PsVTcONsfq-7sw7vAAAH
+[I 260111 18:49:53 app:2438] Client disconnected: PsVTcONsfq-7sw7vAAAH
+[I 260111 18:49:54 app:1818] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:49:54 app:1860] Using 500 cached candles
+[I 260111 18:49:54 app:2433] Client connected: DISWtbz1VRI3rwnIAAAJ
+[I 260111 18:51:16 app:2438] Client disconnected: DISWtbz1VRI3rwnIAAAJ
+[I 260111 18:51:16 app:1818] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:51:16 app:1860] Using 500 cached candles
+[I 260111 18:51:16 app:2433] Client connected: 18wrQuPG1kl6mP-QAAAL
+[I 260111 18:53:28 app:328] Database initialized
+[I 260111 18:53:28 app:2219] Loaded 152689 instruments from shares.json
+[I 260111 18:53:28 app:134] Using cached access token
+[I 260111 18:53:28 app:2530] 🔐 OAuth callback server running on port 5000
+[I 260111 18:53:29 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:53:30 app:197] Telegram sent to 745831096
+[I 260111 18:53:30 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:53:30 app:2549] Starting main server on port 8080...
+[I 260111 18:53:30 app:328] Database initialized
+[I 260111 18:53:31 app:2219] Loaded 152689 instruments from shares.json
+[E 260111 18:53:31 app:2533] Auth server error: [Errno 48] Address already in use
+[I 260111 18:53:31 app:134] Using cached access token
+[I 260111 18:53:31 app:521] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:53:32 app:197] Telegram sent to 745831096
+[I 260111 18:53:32 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:53:32 app:2549] Starting main server on port 8080...
+[I 260111 18:53:33 app:2433] Client connected: Oq02Kx0TViWtAsXaAAAB
+[I 260111 18:53:35 app:2438] Client disconnected: Oq02Kx0TViWtAsXaAAAB
+[I 260111 18:53:36 app:1818] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 18:53:36 app:1860] Using 500 cached candles
+[I 260111 18:53:36 app:2433] Client connected: YuzGwcAtm54KbpGwAAAD
+[I 260111 18:58:05 app:340] Database initialized
+[I 260111 18:58:06 app:2231] Loaded 152689 instruments from shares.json
+[E 260111 18:58:06 app:2545] Auth server error: [Errno 48] Address already in use
+[I 260111 18:58:06 app:134] Using cached access token
+[I 260111 18:58:06 app:533] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:58:07 app:197] Telegram sent to 745831096
+[I 260111 18:58:07 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:58:07 app:2561] Starting main server on port 8080...
+[I 260111 18:58:08 app:2445] Client connected: PzkZujpdKvnr3ELLAAAB
+[I 260111 18:58:24 app:340] Database initialized
+[I 260111 18:58:25 app:2321] Loaded 152689 instruments from shares.json
+[E 260111 18:58:25 app:2635] Auth server error: [Errno 48] Address already in use
+[I 260111 18:58:25 app:134] Using cached access token
+[I 260111 18:58:25 app:623] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:58:26 app:197] Telegram sent to 745831096
+[I 260111 18:58:26 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:58:26 app:2651] Starting main server on port 8080...
+[I 260111 18:58:29 app:2535] Client connected: 4-QbHqheezY2xMJdAAAB
+[I 260111 18:59:10 app:504] Database initialized
+[I 260111 18:59:10 app:2485] Loaded 152689 instruments from shares.json
+[E 260111 18:59:10 app:2799] Auth server error: [Errno 48] Address already in use
+[I 260111 18:59:10 app:134] Using cached access token
+[I 260111 18:59:10 app:787] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:59:11 app:197] Telegram sent to 745831096
+[I 260111 18:59:11 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:59:11 app:2815] Starting main server on port 8080...
+[I 260111 18:59:13 app:2699] Client connected: ppdJPPGEmJyfUXtCAAAB
+[I 260111 18:59:25 app:504] Database initialized
+[I 260111 18:59:25 app:2560] Loaded 152689 instruments from shares.json
+[E 260111 18:59:25 app:2874] Auth server error: [Errno 48] Address already in use
+[I 260111 18:59:25 app:134] Using cached access token
+[I 260111 18:59:26 app:787] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:59:27 app:197] Telegram sent to 745831096
+[I 260111 18:59:27 app:170] ✅ Telegram test message sent successfully!
+[I 260111 18:59:27 app:2890] Starting main server on port 8080...
+[I 260111 18:59:29 app:2774] Client connected: CzC0zNmaLSb0rs2oAAAB
+[I 260111 18:59:41 app:504] Database initialized
+[I 260111 18:59:41 app:2560] Loaded 152689 instruments from shares.json
+[E 260111 18:59:41 app:2874] Auth server error: [Errno 48] Address already in use
+[I 260111 18:59:41 app:134] Using cached access token
+[I 260111 18:59:42 app:787] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 18:59:42 app:197] Telegram sent to 745831096
+[I 260111 18:59:42 app:170] ✅ Telegram test message sent successfully!
+[D 260111 18:59:42 app:293] Market closed - scanner paused
+[I 260111 18:59:42 app:279] 📡 Watchlist signal scanner started
+[I 260111 18:59:42 app:2895] Starting main server on port 8080...
+[I 260111 18:59:43 app:2774] Client connected: KEmo_n7Ys2FOvfuqAAAB
+[D 260111 19:00:42 app:293] Market closed - scanner paused
+[D 260111 19:01:42 app:293] Market closed - scanner paused
+[D 260111 19:02:42 app:293] Market closed - scanner paused
+[I 260111 19:03:42 app:510] Database initialized
+[I 260111 19:03:42 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:03:42 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:03:42 app:134] Using cached access token
+[I 260111 19:03:43 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:03:44 app:197] Telegram sent to 745831096
+[I 260111 19:03:44 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:03:44 app:293] Market closed - scanner paused
+[I 260111 19:03:44 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:03:44 app:2901] Starting main server on port 8080...
+[I 260111 19:03:50 app:2780] Client connected: ifsW4citAa1Dbs9FAAAB
+[I 260111 19:04:17 app:510] Database initialized
+[I 260111 19:04:18 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:04:18 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:04:18 app:134] Using cached access token
+[I 260111 19:04:18 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:04:19 app:197] Telegram sent to 745831096
+[I 260111 19:04:19 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:04:19 app:293] Market closed - scanner paused
+[I 260111 19:04:19 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:04:19 app:2901] Starting main server on port 8080...
+[I 260111 19:04:22 app:2780] Client connected: 8eFgZRkQiq1gEL24AAAB
+[I 260111 19:04:39 app:510] Database initialized
+[I 260111 19:04:43 app:510] Database initialized
+[I 260111 19:04:43 app:2566] Loaded 152689 instruments from shares.json
+[I 260111 19:04:43 app:134] Using cached access token
+[I 260111 19:04:43 app:2877] 🔐 OAuth callback server running on port 5000
+[I 260111 19:04:44 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:04:45 app:197] Telegram sent to 745831096
+[I 260111 19:04:45 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:04:45 app:293] Market closed - scanner paused
+[I 260111 19:04:45 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:04:45 app:2901] Starting main server on port 8080...
+[I 260111 19:04:45 app:510] Database initialized
+[I 260111 19:04:46 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:04:46 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:04:46 app:134] Using cached access token
+[I 260111 19:04:46 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:04:47 app:197] Telegram sent to 745831096
+[I 260111 19:04:47 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:04:47 app:293] Market closed - scanner paused
+[I 260111 19:04:47 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:04:47 app:2901] Starting main server on port 8080...
+[I 260111 19:04:53 app:2780] Client connected: dw9AGCQSWrpiMIaNAAAB
+[I 260111 19:04:55 app:2785] Client disconnected: dw9AGCQSWrpiMIaNAAAB
+[I 260111 19:04:55 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:04:55 app:2132] Using 500 cached candles
+[I 260111 19:04:55 app:2780] Client connected: P0jSY7hDHWsS648uAAAD
+[I 260111 19:05:40 app:2090] Fetching candles for NSE_EQ|INE062A01020, interval=day
+[I 260111 19:05:40 app:2132] Using 500 cached candles
+[D 260111 19:05:45 app:293] Market closed - scanner paused
+[D 260111 19:05:47 app:293] Market closed - scanner paused
+[I 260111 19:06:28 app:2785] Client disconnected: P0jSY7hDHWsS648uAAAD
+[I 260111 19:06:28 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:06:28 app:2132] Using 500 cached candles
+[I 260111 19:06:28 app:2780] Client connected: K5Joznano_IZVI90AAAF
+[I 260111 19:06:43 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:06:43 app:2132] Using 500 cached candles
+[D 260111 19:06:45 app:293] Market closed - scanner paused
+[D 260111 19:06:47 app:293] Market closed - scanner paused
+[I 260111 19:07:17 app:284] Watchlist scanner stopped
+[I 260111 19:07:25 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:07:25 app:2132] Using 500 cached candles
+[D 260111 19:07:32 app:293] Market closed - scanner paused
+[I 260111 19:07:32 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:07:36 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:07:36 app:2132] Using 500 cached candles
+[D 260111 19:07:45 app:293] Market closed - scanner paused
+[D 260111 19:07:47 app:293] Market closed - scanner paused
+[I 260111 19:08:09 app:510] Database initialized
+[I 260111 19:08:09 app:2566] Loaded 152689 instruments from shares.json
+[I 260111 19:08:09 app:134] Using cached access token
+[I 260111 19:08:09 app:2877] 🔐 OAuth callback server running on port 5000
+[I 260111 19:08:10 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:08:11 app:197] Telegram sent to 745831096
+[I 260111 19:08:11 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:08:11 app:293] Market closed - scanner paused
+[I 260111 19:08:11 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:08:11 app:2901] Starting main server on port 8080...
+[I 260111 19:08:11 app:510] Database initialized
+[I 260111 19:08:12 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:08:12 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:08:12 app:134] Using cached access token
+[I 260111 19:08:12 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:08:13 app:197] Telegram sent to 745831096
+[I 260111 19:08:13 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:08:13 app:293] Market closed - scanner paused
+[I 260111 19:08:13 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:08:13 app:2901] Starting main server on port 8080...
+[I 260111 19:08:13 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:08:13 app:2132] Using 500 cached candles
+[I 260111 19:08:14 app:2780] Client connected: DOfMMO3RP1Ed5ir8AAAB
+[I 260111 19:09:03 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:09:03 app:2132] Using 500 cached candles
+[D 260111 19:09:11 app:293] Market closed - scanner paused
+[D 260111 19:09:13 app:293] Market closed - scanner paused
+[D 260111 19:10:11 app:293] Market closed - scanner paused
+[D 260111 19:10:13 app:293] Market closed - scanner paused
+[D 260111 19:11:11 app:293] Market closed - scanner paused
+[D 260111 19:11:13 app:293] Market closed - scanner paused
+[D 260111 19:12:11 app:293] Market closed - scanner paused
+[D 260111 19:12:13 app:293] Market closed - scanner paused
+[D 260111 19:13:11 app:293] Market closed - scanner paused
+[D 260111 19:13:13 app:293] Market closed - scanner paused
+[D 260111 19:14:11 app:293] Market closed - scanner paused
+[D 260111 19:14:13 app:293] Market closed - scanner paused
+[D 260111 19:15:11 app:293] Market closed - scanner paused
+[D 260111 19:15:13 app:293] Market closed - scanner paused
+[D 260111 19:16:11 app:293] Market closed - scanner paused
+[D 260111 19:16:13 app:293] Market closed - scanner paused
+[I 260111 19:16:27 app:510] Database initialized
+[I 260111 19:16:28 app:2566] Loaded 152689 instruments from shares.json
+[I 260111 19:16:28 app:134] Using cached access token
+[I 260111 19:16:28 app:2877] 🔐 OAuth callback server running on port 5000
+[I 260111 19:16:28 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:16:29 app:197] Telegram sent to 745831096
+[I 260111 19:16:29 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:16:29 app:293] Market closed - scanner paused
+[I 260111 19:16:29 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:16:29 app:2901] Starting main server on port 8080...
+[I 260111 19:16:30 app:510] Database initialized
+[I 260111 19:16:31 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:16:31 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:16:31 app:134] Using cached access token
+[I 260111 19:16:31 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:16:31 app:197] Telegram sent to 745831096
+[I 260111 19:16:31 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:16:31 app:293] Market closed - scanner paused
+[I 260111 19:16:31 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:16:31 app:2901] Starting main server on port 8080...
+[D 260111 19:17:29 app:293] Market closed - scanner paused
+[D 260111 19:17:31 app:293] Market closed - scanner paused
+[D 260111 19:18:29 app:293] Market closed - scanner paused
+[D 260111 19:18:31 app:293] Market closed - scanner paused
+[I 260111 19:19:03 app:510] Database initialized
+[I 260111 19:19:03 app:2566] Loaded 152689 instruments from shares.json
+[I 260111 19:19:03 app:134] Using cached access token
+[I 260111 19:19:03 app:2877] 🔐 OAuth callback server running on port 5000
+[I 260111 19:19:03 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:19:14 app:197] Telegram sent to 745831096
+[I 260111 19:19:14 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:19:14 app:293] Market closed - scanner paused
+[I 260111 19:19:14 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:19:14 app:2901] Starting main server on port 8080...
+[I 260111 19:19:15 app:510] Database initialized
+[I 260111 19:19:15 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:19:15 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:19:15 app:134] Using cached access token
+[I 260111 19:19:16 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:19:17 app:197] Telegram sent to 745831096
+[I 260111 19:19:17 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:19:17 app:293] Market closed - scanner paused
+[I 260111 19:19:17 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:19:17 app:2901] Starting main server on port 8080...
+[D 260111 19:20:14 app:293] Market closed - scanner paused
+[D 260111 19:20:17 app:293] Market closed - scanner paused
+[I 260111 19:21:01 app:510] Database initialized
+[I 260111 19:21:01 app:2566] Loaded 152689 instruments from shares.json
+[I 260111 19:21:01 app:134] Using cached access token
+[I 260111 19:21:01 app:2877] 🔐 OAuth callback server running on port 5000
+[I 260111 19:21:02 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:21:12 app:197] Telegram sent to 745831096
+[I 260111 19:21:12 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:21:12 app:293] Market closed - scanner paused
+[I 260111 19:21:12 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:21:12 app:2901] Starting main server on port 8080...
+[I 260111 19:21:13 app:510] Database initialized
+[I 260111 19:21:14 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:21:14 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:21:14 app:134] Using cached access token
+[I 260111 19:21:14 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:21:15 app:197] Telegram sent to 745831096
+[I 260111 19:21:15 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:21:15 app:293] Market closed - scanner paused
+[I 260111 19:21:15 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:21:15 app:2901] Starting main server on port 8080...
+[I 260111 19:21:16 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:21:16 app:2132] Using 500 cached candles
+[I 260111 19:21:16 app:2780] Client connected: kLec87f-L92Xe4YPAAAB
+[I 260111 19:21:36 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:21:36 app:2132] Using 500 cached candles
+[I 260111 19:21:38 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 19:21:38 app:2136] Fetching from API: NSE_INDEX|Nifty 50, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 19:21:38 app:1197] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 19:21:38 app:2140] Fetched 715 candles from API
+[D 260111 19:22:12 app:293] Market closed - scanner paused
+[D 260111 19:22:15 app:293] Market closed - scanner paused
+[I 260111 19:22:15 app:2688] Search 'sb' returned 50 results
+[I 260111 19:22:16 app:2688] Search 'sbi' returned 50 results
+[I 260111 19:22:16 app:2688] Search 'sbin' returned 50 results
+[I 260111 19:22:17 app:2090] Fetching candles for NSE_EQ|INE062A01020, interval=30minute
+[I 260111 19:22:17 app:2136] Fetching from API: NSE_EQ|INE062A01020, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 19:22:17 app:1197] V3 API: NSE_EQ|INE062A01020, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 19:22:17 app:2140] Fetched 715 candles from API
+[I 260111 19:22:27 app:2090] Fetching candles for NSE_EQ|INE062A01020, interval=5minute
+[I 260111 19:22:27 app:2136] Fetching from API: NSE_EQ|INE062A01020, interval=5minute, from=2025-12-17, to=2026-01-11
+[I 260111 19:22:27 app:1197] V3 API: NSE_EQ|INE062A01020, unit=minutes, interval=5, to=2026-01-11, from=2025-12-17
+[I 260111 19:22:27 app:2140] Fetched 1275 candles from API
+[I 260111 19:22:37 app:2090] Fetching candles for NSE_EQ|INE062A01020, interval=5minute
+[I 260111 19:22:37 app:2136] Fetching from API: NSE_EQ|INE062A01020, interval=5minute, from=2025-12-17, to=2026-01-11
+[I 260111 19:22:37 app:1197] V3 API: NSE_EQ|INE062A01020, unit=minutes, interval=5, to=2026-01-11, from=2025-12-17
+[I 260111 19:22:37 app:2140] Fetched 1275 candles from API
+[I 260111 19:22:41 app:2090] Fetching candles for NSE_EQ|INE062A01020, interval=30minute
+[I 260111 19:22:41 app:2136] Fetching from API: NSE_EQ|INE062A01020, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 19:22:41 app:1197] V3 API: NSE_EQ|INE062A01020, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 19:22:41 app:2140] Fetched 715 candles from API
+[I 260111 19:22:51 app:2688] Search 'co' returned 50 results
+[I 260111 19:22:51 app:2688] Search 'coa' returned 50 results
+[I 260111 19:22:51 app:2688] Search 'coal' returned 50 results
+[I 260111 19:22:53 app:2688] Search 'coal' returned 1 results
+[I 260111 19:22:54 app:2090] Fetching candles for NSE_EQ|INE522F01014, interval=30minute
+[I 260111 19:22:54 app:2136] Fetching from API: NSE_EQ|INE522F01014, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 19:22:54 app:1197] V3 API: NSE_EQ|INE522F01014, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 19:22:54 app:2140] Fetched 715 candles from API
+[D 260111 19:23:12 app:293] Market closed - scanner paused
+[D 260111 19:23:15 app:293] Market closed - scanner paused
+[I 260111 19:24:11 app:2090] Fetching candles for NSE_EQ|INE522F01014, interval=30minute
+[I 260111 19:24:11 app:2136] Fetching from API: NSE_EQ|INE522F01014, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 19:24:11 app:1197] V3 API: NSE_EQ|INE522F01014, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 19:24:11 app:2140] Fetched 715 candles from API
+[D 260111 19:24:12 app:293] Market closed - scanner paused
+[D 260111 19:24:15 app:293] Market closed - scanner paused
+[I 260111 19:24:23 app:2090] Fetching candles for NSE_EQ|INE522F01014, interval=30minute
+[I 260111 19:24:23 app:2136] Fetching from API: NSE_EQ|INE522F01014, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 19:24:23 app:1197] V3 API: NSE_EQ|INE522F01014, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 19:24:23 app:2140] Fetched 715 candles from API
+[I 260111 19:24:55 app:2090] Fetching candles for NSE_EQ|INE522F01014, interval=30minute
+[I 260111 19:24:55 app:2136] Fetching from API: NSE_EQ|INE522F01014, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 19:24:55 app:1197] V3 API: NSE_EQ|INE522F01014, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 19:24:55 app:2140] Fetched 715 candles from API
+[I 260111 19:24:59 app:2090] Fetching candles for NSE_EQ|INE522F01014, interval=month
+[I 260111 19:24:59 app:2136] Fetching from API: NSE_EQ|INE522F01014, interval=month, from=2021-01-12, to=2026-01-11
+[I 260111 19:24:59 app:1197] V3 API: NSE_EQ|INE522F01014, unit=months, interval=1, to=2026-01-11, from=2021-01-12
+[I 260111 19:24:59 app:2140] Fetched 61 candles from API
+[D 260111 19:25:12 app:293] Market closed - scanner paused
+[D 260111 19:25:15 app:293] Market closed - scanner paused
+[I 260111 19:25:31 app:2090] Fetching candles for NSE_EQ|INE522F01014, interval=week
+[I 260111 19:25:31 app:2136] Fetching from API: NSE_EQ|INE522F01014, interval=week, from=2024-01-12, to=2026-01-11
+[I 260111 19:25:31 app:1197] V3 API: NSE_EQ|INE522F01014, unit=weeks, interval=1, to=2026-01-11, from=2024-01-12
+[I 260111 19:25:31 app:2140] Fetched 105 candles from API
+[I 260111 19:25:41 app:2090] Fetching candles for NSE_EQ|INE522F01014, interval=day
+[I 260111 19:25:41 app:2132] Using 496 cached candles
+[I 260111 19:25:43 app:2090] Fetching candles for NSE_EQ|INE522F01014, interval=1hour
+[I 260111 19:25:43 app:2136] Fetching from API: NSE_EQ|INE522F01014, interval=1hour, from=2025-10-23, to=2026-01-11
+[I 260111 19:25:43 app:1197] V3 API: NSE_EQ|INE522F01014, unit=hours, interval=1, to=2026-01-11, from=2025-10-23
+[I 260111 19:25:43 app:2140] Fetched 385 candles from API
+[D 260111 19:26:12 app:293] Market closed - scanner paused
+[D 260111 19:26:15 app:293] Market closed - scanner paused
+[I 260111 19:26:35 app:2688] Search 'ni' returned 50 results
+[I 260111 19:26:36 app:2688] Search 'nif' returned 38 results
+[I 260111 19:26:36 app:2688] Search 'nift' returned 28 results
+[I 260111 19:26:36 app:2688] Search 'nifty' returned 28 results
+[I 260111 19:26:38 app:2688] Search 'nifty' returned 50 results
+[I 260111 19:26:43 app:2688] Search 'nifty' returned 50 results
+[I 260111 19:26:49 app:2688] Search 'nifty' returned 50 results
+[I 260111 19:26:52 app:2688] Search 'nift' returned 50 results
+[I 260111 19:26:53 app:2688] Search 'nif' returned 50 results
+[I 260111 19:26:53 app:2688] Search 'ni' returned 50 results
+[I 260111 19:26:55 app:2785] Client disconnected: kLec87f-L92Xe4YPAAAB
+[I 260111 19:26:55 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:26:55 app:2132] Using 500 cached candles
+[I 260111 19:26:55 app:2780] Client connected: oBGYGaXjm-4nqVd0AAAD
+[I 260111 19:27:08 app:510] Database initialized
+[I 260111 19:27:09 app:2566] Loaded 152689 instruments from shares.json
+[I 260111 19:27:09 app:134] Using cached access token
+[I 260111 19:27:09 app:2877] 🔐 OAuth callback server running on port 5000
+[I 260111 19:27:09 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:27:10 app:197] Telegram sent to 745831096
+[I 260111 19:27:10 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:27:10 app:293] Market closed - scanner paused
+[I 260111 19:27:10 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:27:10 app:2901] Starting main server on port 8080...
+[I 260111 19:27:11 app:510] Database initialized
+[I 260111 19:27:11 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:27:11 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:27:11 app:134] Using cached access token
+[I 260111 19:27:11 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:27:12 app:197] Telegram sent to 745831096
+[I 260111 19:27:12 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:27:12 app:293] Market closed - scanner paused
+[I 260111 19:27:12 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:27:12 app:2901] Starting main server on port 8080...
+[I 260111 19:27:14 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:27:14 app:2132] Using 500 cached candles
+[I 260111 19:27:14 app:2780] Client connected: WS_JRV3itYFFT7aIAAAB
+[I 260111 19:27:27 app:2785] Client disconnected: WS_JRV3itYFFT7aIAAAB
+[I 260111 19:27:27 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:27:27 app:2132] Using 500 cached candles
+[I 260111 19:27:28 app:2780] Client connected: 9vYmKwM-1FeKwh9tAAAD
+[I 260111 19:27:37 app:2688] Search 'sb' returned 50 results
+[I 260111 19:27:37 app:2688] Search 'sbi' returned 26 results
+[I 260111 19:27:39 app:2090] Fetching candles for NSE_EQ|INE062A01020, interval=day
+[I 260111 19:27:39 app:2132] Using 500 cached candles
+[I 260111 19:27:46 app:2090] Fetching candles for NSE_EQ|INE062A01020, interval=day
+[I 260111 19:27:46 app:2132] Using 500 cached candles
+[I 260111 19:28:09 app:2090] Fetching candles for NSE_EQ|INE062A01020, interval=week
+[I 260111 19:28:09 app:2136] Fetching from API: NSE_EQ|INE062A01020, interval=week, from=2024-01-12, to=2026-01-11
+[I 260111 19:28:09 app:1197] V3 API: NSE_EQ|INE062A01020, unit=weeks, interval=1, to=2026-01-11, from=2024-01-12
+[I 260111 19:28:09 app:2140] Fetched 105 candles from API
+[D 260111 19:28:10 app:293] Market closed - scanner paused
+[D 260111 19:28:12 app:293] Market closed - scanner paused
+[D 260111 19:29:10 app:293] Market closed - scanner paused
+[D 260111 19:29:12 app:293] Market closed - scanner paused
+[I 260111 19:29:14 app:2785] Client disconnected: 9vYmKwM-1FeKwh9tAAAD
+[I 260111 19:29:15 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:29:15 app:2132] Using 500 cached candles
+[I 260111 19:29:15 app:2780] Client connected: yQ1jIVippK56UJiDAAAF
+[D 260111 19:30:10 app:293] Market closed - scanner paused
+[D 260111 19:30:12 app:293] Market closed - scanner paused
+[D 260111 19:31:10 app:293] Market closed - scanner paused
+[D 260111 19:31:12 app:293] Market closed - scanner paused
+[D 260111 19:32:10 app:293] Market closed - scanner paused
+[D 260111 19:32:12 app:293] Market closed - scanner paused
+[I 260111 19:32:25 app:510] Database initialized
+[I 260111 19:32:25 app:2566] Loaded 152689 instruments from shares.json
+[I 260111 19:32:25 app:134] Using cached access token
+[I 260111 19:32:25 app:2877] 🔐 OAuth callback server running on port 5000
+[I 260111 19:32:25 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:32:26 app:197] Telegram sent to 745831096
+[I 260111 19:32:26 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:32:26 app:293] Market closed - scanner paused
+[I 260111 19:32:26 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:32:26 app:2901] Starting main server on port 8080...
+[I 260111 19:32:27 app:510] Database initialized
+[I 260111 19:32:27 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:32:27 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:32:27 app:134] Using cached access token
+[I 260111 19:32:27 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:32:28 app:197] Telegram sent to 745831096
+[I 260111 19:32:28 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:32:28 app:293] Market closed - scanner paused
+[I 260111 19:32:28 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:32:28 app:2901] Starting main server on port 8080...
+[I 260111 19:32:29 app:2780] Client connected: Zx7X8tCHULZ4y4D2AAAB
+[I 260111 19:32:38 app:510] Database initialized
+[I 260111 19:32:38 app:2566] Loaded 152689 instruments from shares.json
+[I 260111 19:32:38 app:134] Using cached access token
+[I 260111 19:32:38 app:2877] 🔐 OAuth callback server running on port 5000
+[I 260111 19:32:38 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:32:40 app:197] Telegram sent to 745831096
+[I 260111 19:32:40 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:32:40 app:293] Market closed - scanner paused
+[I 260111 19:32:40 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:32:40 app:2901] Starting main server on port 8080...
+[I 260111 19:32:40 app:510] Database initialized
+[I 260111 19:32:41 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:32:41 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:32:41 app:134] Using cached access token
+[I 260111 19:32:41 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:32:42 app:197] Telegram sent to 745831096
+[I 260111 19:32:42 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:32:42 app:293] Market closed - scanner paused
+[I 260111 19:32:42 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:32:42 app:2901] Starting main server on port 8080...
+[I 260111 19:32:45 app:2780] Client connected: Yi1Sehth80hfACpvAAAB
+[I 260111 19:32:58 app:2785] Client disconnected: Yi1Sehth80hfACpvAAAB
+[I 260111 19:32:59 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:32:59 app:2132] Using 500 cached candles
+[I 260111 19:32:59 app:2780] Client connected: fqhdgHvYP1I_1wtmAAAD
+[I 260111 19:33:05 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=week
+[I 260111 19:33:05 app:2132] Using 500 cached candles
+[I 260111 19:33:06 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 19:33:06 app:2136] Fetching from API: NSE_INDEX|Nifty 50, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 19:33:06 app:1197] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 19:33:06 app:2140] Fetched 715 candles from API
+[I 260111 19:33:07 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=15minute
+[I 260111 19:33:07 app:2136] Fetching from API: NSE_INDEX|Nifty 50, interval=15minute, from=2025-12-17, to=2026-01-11
+[I 260111 19:33:07 app:1197] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=15, to=2026-01-11, from=2025-12-17
+[I 260111 19:33:07 app:2140] Fetched 425 candles from API
+[I 260111 19:33:09 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=1hour
+[I 260111 19:33:09 app:2132] Using 435 cached candles
+[I 260111 19:33:33 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=30minute
+[I 260111 19:33:33 app:2136] Fetching from API: NSE_INDEX|Nifty 50, interval=30minute, from=2025-10-23, to=2026-01-11
+[I 260111 19:33:33 app:1197] V3 API: NSE_INDEX|Nifty 50, unit=minutes, interval=30, to=2026-01-11, from=2025-10-23
+[I 260111 19:33:33 app:2140] Fetched 715 candles from API
+[D 260111 19:33:40 app:293] Market closed - scanner paused
+[D 260111 19:33:42 app:293] Market closed - scanner paused
+[I 260111 19:34:16 app:510] Database initialized
+[I 260111 19:34:17 app:2566] Loaded 152689 instruments from shares.json
+[I 260111 19:34:17 app:134] Using cached access token
+[I 260111 19:34:17 app:2877] 🔐 OAuth callback server running on port 5000
+[I 260111 19:34:17 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:34:18 app:197] Telegram sent to 745831096
+[I 260111 19:34:18 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:34:18 app:293] Market closed - scanner paused
+[I 260111 19:34:18 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:34:18 app:2901] Starting main server on port 8080...
+[I 260111 19:34:19 app:510] Database initialized
+[I 260111 19:34:19 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:34:19 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:34:19 app:134] Using cached access token
+[I 260111 19:34:19 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:34:20 app:197] Telegram sent to 745831096
+[I 260111 19:34:20 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:34:20 app:293] Market closed - scanner paused
+[I 260111 19:34:20 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:34:20 app:2901] Starting main server on port 8080...
+[I 260111 19:34:23 app:2780] Client connected: LzfkqZQaKDsXTPbBAAAB
+[I 260111 19:34:27 app:2785] Client disconnected: LzfkqZQaKDsXTPbBAAAB
+[I 260111 19:34:27 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:34:27 app:2132] Using 500 cached candles
+[I 260111 19:34:27 app:2780] Client connected: eR18pLRb7i8WLr4-AAAD
+[I 260111 19:34:34 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=week
+[I 260111 19:34:34 app:2132] Using 500 cached candles
+[D 260111 19:35:18 app:293] Market closed - scanner paused
+[D 260111 19:35:20 app:293] Market closed - scanner paused
+[D 260111 19:36:18 app:293] Market closed - scanner paused
+[D 260111 19:36:20 app:293] Market closed - scanner paused
+[I 260111 19:37:06 app:510] Database initialized
+[I 260111 19:37:06 app:2566] Loaded 152689 instruments from shares.json
+[I 260111 19:37:06 app:134] Using cached access token
+[I 260111 19:37:06 app:2877] 🔐 OAuth callback server running on port 5000
+[I 260111 19:37:06 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:37:07 app:197] Telegram sent to 745831096
+[I 260111 19:37:07 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:37:07 app:293] Market closed - scanner paused
+[I 260111 19:37:07 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:37:07 app:2901] Starting main server on port 8080...
+[I 260111 19:37:08 app:510] Database initialized
+[I 260111 19:37:08 app:2566] Loaded 152689 instruments from shares.json
+[E 260111 19:37:08 app:2880] Auth server error: [Errno 48] Address already in use
+[I 260111 19:37:08 app:134] Using cached access token
+[I 260111 19:37:08 app:793] Logged in as: RUTVIK V SHAH (2GAA54)
+[I 260111 19:37:10 app:197] Telegram sent to 745831096
+[I 260111 19:37:10 app:170] ✅ Telegram test message sent successfully!
+[D 260111 19:37:10 app:293] Market closed - scanner paused
+[I 260111 19:37:10 app:279] 📡 Watchlist signal scanner started
+[I 260111 19:37:10 app:2901] Starting main server on port 8080...
+[I 260111 19:37:12 app:2780] Client connected: srJee2fz62Bpk_iYAAAB
+[I 260111 19:37:17 app:2785] Client disconnected: srJee2fz62Bpk_iYAAAB
+[I 260111 19:37:18 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:37:18 app:2132] Using 500 cached candles
+[I 260111 19:37:18 app:2780] Client connected: CEViTs6IU_s_VKloAAAD
+[I 260111 19:37:21 app:2785] Client disconnected: CEViTs6IU_s_VKloAAAD
+[I 260111 19:37:22 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:37:22 app:2132] Using 500 cached candles
+[I 260111 19:37:22 app:2780] Client connected: IRviD5eAtjLXL4mOAAAF
+[I 260111 19:37:25 app:2090] Fetching candles for NSE_INDEX|Nifty 50, interval=day
+[I 260111 19:37:25 app:2132] Using 500 cached candles
+[I 260111 19:37:28 app:2688] Search 'sb' returned 50 results
+[I 260111 19:37:28 app:2688] Search 'sbi' returned 50 results
+[I 260111 19:37:29 app:2688] Search 'sbin' returned 50 results
+[I 260111 19:37:29 app:2090] Fetching candles for NSE_EQ|INE062A01020, interval=day
+[I 260111 19:37:29 app:2132] Using 500 cached candles
+[D 260111 19:38:07 app:293] Market closed - scanner paused
+[D 260111 19:38:10 app:293] Market closed - scanner paused
+[D 260111 19:39:07 app:293] Market closed - scanner paused
+[D 260111 19:39:10 app:293] Market closed - scanner paused
+[D 260111 19:40:07 app:293] Market closed - scanner paused
+[D 260111 19:40:10 app:293] Market closed - scanner paused
